@@ -1,0 +1,109 @@
+{
+  "detector": "D4",
+  "verdict": "FAIL",
+  "passed_count": 0,
+  "total_count": 5,
+  "failing_runtimes": [
+    "classicladder_bare",
+    "openplc_podman",
+    "openplc_loaded",
+    "beremiz_bare",
+    "forte_podman"
+  ],
+  "criteria": {
+    "fa1000_max": 35.0,
+    "recall_min": 0.8,
+    "transfer_mult_max": 2.0,
+    "noise_shift_fa1000_max": 100.0
+  },
+  "per_plc": [
+    {
+      "runtime": "classicladder_bare",
+      "label": "LinuxCNC ClassicLadder",
+      "holdout": false,
+      "status": "FAIL",
+      "fa1000": 19.84,
+      "recall": 0.7917,
+      "f1": 0.8352,
+      "noise_fa1000": 809.52,
+      "worst_cross_fa1000": 57.54,
+      "worst_cross_src": "openplc_loaded",
+      "p99_ms": 10.246,
+      "reasons": [
+        "recall 79.2% < 80%",
+        "cross-PLC transfer FA/1k 57.54 (from openplc_loaded) > 39.7",
+        "noise-shift FA/1k 809.52 > 100.0"
+      ]
+    },
+    {
+      "runtime": "openplc_podman",
+      "label": "OpenPLC v3 (Podman)",
+      "holdout": false,
+      "status": "FAIL",
+      "fa1000": 0.0,
+      "recall": 0.6875,
+      "f1": 0.8148,
+      "noise_fa1000": 503.97,
+      "worst_cross_fa1000": 29.76,
+      "worst_cross_src": "openplc_loaded",
+      "p99_ms": 10.906,
+      "reasons": [
+        "recall 68.8% < 80%",
+        "noise-shift FA/1k 503.97 > 100.0"
+      ]
+    },
+    {
+      "runtime": "openplc_loaded",
+      "label": "OpenPLC v3 (Loaded)",
+      "holdout": false,
+      "status": "FAIL",
+      "fa1000": 37.7,
+      "recall": 0.8958,
+      "f1": 0.8431,
+      "noise_fa1000": 876.98,
+      "worst_cross_fa1000": 0.0,
+      "worst_cross_src": "classicladder_bare",
+      "p99_ms": 10.959,
+      "reasons": [
+        "same-PLC FA/1k 37.7 > 35.0",
+        "noise-shift FA/1k 876.98 > 100.0"
+      ]
+    },
+    {
+      "runtime": "beremiz_bare",
+      "label": "Beremiz / MatIEC (C)",
+      "holdout": false,
+      "status": "FAIL",
+      "fa1000": 49.6,
+      "recall": 0.8438,
+      "f1": 0.802,
+      "noise_fa1000": 811.51,
+      "worst_cross_fa1000": 93.25,
+      "worst_cross_src": "openplc_loaded",
+      "p99_ms": 10.197,
+      "reasons": [
+        "same-PLC FA/1k 49.6 > 35.0",
+        "noise-shift FA/1k 811.51 > 100.0"
+      ]
+    },
+    {
+      "runtime": "forte_podman",
+      "label": "4diac FORTE (IEC 61499)",
+      "holdout": true,
+      "status": "FAIL",
+      "fa1000": 0.0,
+      "recall": 0.7188,
+      "f1": 0.8364,
+      "noise_fa1000": 636.9,
+      "worst_cross_fa1000": 45.63,
+      "worst_cross_src": "openplc_loaded",
+      "p99_ms": 10.268,
+      "reasons": [
+        "recall 71.9% < 80%",
+        "cross-PLC transfer FA/1k 45.63 (from openplc_loaded) > 35.0",
+        "noise-shift FA/1k 636.9 > 100.0"
+      ]
+    }
+  ],
+  "next_action": "Redesign ONE unified adaptive IDS (D5) using non-holdout PLCs and re-test against frozen holdout."
+}

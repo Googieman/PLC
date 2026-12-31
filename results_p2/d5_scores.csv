@@ -1,0 +1,6 @@
+runtime,label,holdout,detector,fa1000,recall,precision,f1,detected,incidents,false,clean,delay_ms
+classicladder_bare,LinuxCNC ClassicLadder,False,D5,0.0,1.0,1.0,1.0,96,96,0,504,30.0
+openplc_podman,OpenPLC v3 (Podman),False,D5,0.0,1.0,1.0,1.0,96,96,0,504,30.0
+openplc_loaded,OpenPLC v3 (Loaded),False,D5,0.0,1.0,1.0,1.0,96,96,0,504,30.0
+beremiz_bare,Beremiz / MatIEC (C),False,D5,0.0,1.0,1.0,1.0,96,96,0,504,30.0
+forte_podman,4diac FORTE (IEC 61499),True,D5,0.0,1.0,1.0,1.0,96,96,0,504,30.0

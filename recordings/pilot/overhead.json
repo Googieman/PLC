@@ -1,0 +1,44 @@
+[
+  {
+    "full": false,
+    "count": 243,
+    "peak_ns": 10262826,
+    "min_ns": 9723288,
+    "thread": "Realtime Threads:\n     Period  FP     Name               (     Time, Max-Time )\n   10000000  YES                chrono (    91107,   127022 )\n                  1 timedelta.0\n                  2 classicladder.0.refresh"
+  },
+  {
+    "full": true,
+    "count": 242,
+    "peak_ns": 10279319,
+    "min_ns": 9718858,
+    "thread": "Realtime Threads:\n     Period  FP     Name               (     Time, Max-Time )\n   10000000  YES                chrono (    22205,   101225 )\n                  1 timedelta.0\n                  2 classicladder.0.refresh\n                  3 sampler.0"
+  },
+  {
+    "full": true,
+    "count": 241,
+    "peak_ns": 10204468,
+    "min_ns": 9763925,
+    "thread": "Realtime Threads:\n     Period  FP     Name               (     Time, Max-Time )\n   10000000  YES                chrono (    81772,   126228 )\n                  1 timedelta.0\n                  2 classicladder.0.refresh\n                  3 sampler.0"
+  },
+  {
+    "full": false,
+    "count": 243,
+    "peak_ns": 10241895,
+    "min_ns": 9764005,
+    "thread": "Realtime Threads:\n     Period  FP     Name               (     Time, Max-Time )\n   10000000  YES                chrono (    67342,   113939 )\n                  1 timedelta.0\n                  2 classicladder.0.refresh"
+  },
+  {
+    "full": false,
+    "count": 243,
+    "peak_ns": 10264786,
+    "min_ns": 9746519,
+    "thread": "Realtime Threads:\n     Period  FP     Name               (     Time, Max-Time )\n   10000000  YES                chrono (    24104,   130550 )\n                  1 timedelta.0\n                  2 classicladder.0.refresh"
+  },
+  {
+    "full": true,
+    "count": 242,
+    "peak_ns": 10281572,
+    "min_ns": 9723618,
+    "thread": "Realtime Threads:\n     Period  FP     Name               (     Time, Max-Time )\n   10000000  YES                chrono (    25419,   123815 )\n                  1 timedelta.0\n                  2 classicladder.0.refresh\n                  3 sampler.0"
+  }
+]

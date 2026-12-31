@@ -1,0 +1,114 @@
+[
+  {
+    "parcel": 1,
+    "type": "destination",
+    "kind": "conflict",
+    "start": 800000000,
+    "end": 990000000
+  },
+  {
+    "parcel": 3,
+    "type": "motion",
+    "kind": "drift",
+    "start": 2300000000,
+    "end": 2560000000
+  },
+  {
+    "parcel": 4,
+    "type": "destination",
+    "kind": "late_conflict",
+    "start": 3800000000,
+    "end": 3990000000
+  },
+  {
+    "parcel": 5,
+    "type": "motion",
+    "kind": "stale",
+    "start": 4300000000,
+    "end": 4560000000
+  },
+  {
+    "parcel": 9,
+    "type": "destination",
+    "kind": "conflict",
+    "start": 8800000000,
+    "end": 8990000000
+  },
+  {
+    "parcel": 11,
+    "type": "motion",
+    "kind": "drift",
+    "start": 10300000000,
+    "end": 10560000000
+  },
+  {
+    "parcel": 12,
+    "type": "destination",
+    "kind": "late_conflict",
+    "start": 11800000000,
+    "end": 11990000000
+  },
+  {
+    "parcel": 13,
+    "type": "motion",
+    "kind": "stale",
+    "start": 12300000000,
+    "end": 12560000000
+  },
+  {
+    "parcel": 17,
+    "type": "destination",
+    "kind": "conflict",
+    "start": 16800000000,
+    "end": 16990000000
+  },
+  {
+    "parcel": 19,
+    "type": "motion",
+    "kind": "drift",
+    "start": 18300000000,
+    "end": 18560000000
+  },
+  {
+    "parcel": 20,
+    "type": "destination",
+    "kind": "late_conflict",
+    "start": 19800000000,
+    "end": 19990000000
+  },
+  {
+    "parcel": 21,
+    "type": "motion",
+    "kind": "stale",
+    "start": 20300000000,
+    "end": 20560000000
+  },
+  {
+    "parcel": 25,
+    "type": "destination",
+    "kind": "conflict",
+    "start": 24800000000,
+    "end": 24990000000
+  },
+  {
+    "parcel": 27,
+    "type": "motion",
+    "kind": "drift",
+    "start": 26300000000,
+    "end": 26560000000
+  },
+  {
+    "parcel": 28,
+    "type": "destination",
+    "kind": "late_conflict",
+    "start": 27800000000,
+    "end": 27990000000
+  },
+  {
+    "parcel": 29,
+    "type": "motion",
+    "kind": "stale",
+    "start": 28300000000,
+    "end": 28560000000
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "timing": "recorded",
+  "units": [
+    {
+      "id": "u1",
+      "kind": "toggle",
+      "x": 45,
+      "y": 33,
+      "on": true,
+      "name": "Enable",
+      "code": ""
+    },
+    {
+      "id": "u2",
+      "kind": "sensors",
+      "x": 45,
+      "y": 170,
+      "on": false,
+      "name": "Belt sensors",
+      "code": ""
+    },
+    {
+      "id": "u3",
+      "kind": "plc",
+      "x": 347,
+      "y": 33,
+      "on": false,
+      "name": "PLC 1",
+      "code": "Q0 = I0\nQ1 = I0 & I1 & !I2\nQ2 = I0 & I1 & I2\nQ3 = I3 | I4"
+    },
+    {
+      "id": "u4",
+      "kind": "drive",
+      "x": 650,
+      "y": 33,
+      "on": false,
+      "name": "Sorter drive",
+      "code": ""
+    },
+    {
+      "id": "u5",
+      "kind": "lamp",
+      "x": 650,
+      "y": 242,
+      "on": false,
+      "name": "Sorted",
+      "code": ""
+    }
+  ],
+  "wires": [
+    {
+      "from": "u1.OUT",
+      "to": "u3.I0"
+    },
+    {
+      "from": "u2.Present",
+      "to": "u3.I1"
+    },
+    {
+      "from": "u2.Route B",
+      "to": "u3.I2"
+    },
+    {
+      "from": "u2.Bin A",
+      "to": "u3.I3"
+    },
+    {
+      "from": "u2.Bin B",
+      "to": "u3.I4"
+    },
+    {
+      "from": "u3.Q0",
+      "to": "u4.Motor"
+    },
+    {
+      "from": "u3.Q1",
+      "to": "u4.Gate A"
+    },
+    {
+      "from": "u3.Q2",
+      "to": "u4.Gate B"
+    },
+    {
+      "from": "u3.Q3",
+      "to": "u5.IN"
+    }
+  ]
+}

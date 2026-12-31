@@ -1,0 +1,10 @@
+{
+  "platform": "Linux-7.3.10-6-omarchy-x86_64-with-glibc2.44",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+  "start": "2026-12-26T11:22:51.853616+05:30",
+  "period_ns": 10000000,
+  "updates": 6000,
+  "release": "Debian linuxcnc-uspace 2.9.4-2+deb13u1, POSIX simulation",
+  "governor": "powersave",
+  "notes": "Shared development laptop. Other activity was not isolated."
+}

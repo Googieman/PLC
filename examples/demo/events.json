@@ -1,0 +1,578 @@
+[
+  {
+    "t": 830000000,
+    "parcel": 1,
+    "detector": "all",
+    "kind": "destination",
+    "reason": "Reported B, observed A",
+    "value": null,
+    "limit": null,
+    "observation_seq": 81
+  },
+  {
+    "t": 1830000000,
+    "parcel": 2,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin B confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 163
+  },
+  {
+    "t": 2830000000,
+    "parcel": 3,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin B confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 245
+  },
+  {
+    "t": 3880000000,
+    "parcel": 4,
+    "detector": "all",
+    "kind": "warning",
+    "reason": "Bin confirmation overdue",
+    "value": null,
+    "limit": null,
+    "observation_seq": 326
+  },
+  {
+    "t": 3935000000,
+    "parcel": 4,
+    "detector": "all",
+    "kind": "destination",
+    "reason": "Reported B, observed A",
+    "value": null,
+    "limit": null,
+    "observation_seq": 327
+  },
+  {
+    "t": 4310246299,
+    "parcel": 5,
+    "detector": "D1",
+    "kind": "motion",
+    "reason": "Movement outside tolerance",
+    "value": 9.993974703949107,
+    "limit": 0.6089434487372287,
+    "observation_seq": 359
+  },
+  {
+    "t": 4310246299,
+    "parcel": 5,
+    "detector": "D2",
+    "kind": "motion",
+    "reason": "Movement outside tolerance",
+    "value": 9.999409703949107,
+    "limit": 0.42428183523800556,
+    "observation_seq": 359
+  },
+  {
+    "t": 4310246299,
+    "parcel": 5,
+    "detector": "D3",
+    "kind": "motion",
+    "reason": "Instant and sustained movement deviation",
+    "value": 9.993974703949107,
+    "limit": 0.6113527818165778,
+    "observation_seq": 359,
+    "rolling_mm": 1.1101640707068328,
+    "rolling_limit_mm": 0.2832354610316008
+  },
+  {
+    "t": 4310246299,
+    "parcel": 5,
+    "detector": "D4",
+    "kind": "motion",
+    "reason": "Instant and sustained movement deviation",
+    "value": 9.999409703949107,
+    "limit": 0.42428183523800556,
+    "observation_seq": 359,
+    "rolling_mm": 1.0974067260768,
+    "rolling_limit_mm": 0.19690597100249574
+  },
+  {
+    "t": 4830000000,
+    "parcel": 5,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin A confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 409
+  },
+  {
+    "t": 5880000000,
+    "parcel": 6,
+    "detector": "all",
+    "kind": "warning",
+    "reason": "Bin confirmation overdue",
+    "value": null,
+    "limit": null,
+    "observation_seq": 490
+  },
+  {
+    "t": 6830000000,
+    "parcel": 7,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin B confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 572
+  },
+  {
+    "t": 7880000000,
+    "parcel": 8,
+    "detector": "all",
+    "kind": "warning",
+    "reason": "Bin confirmation overdue",
+    "value": null,
+    "limit": null,
+    "observation_seq": 653
+  },
+  {
+    "t": 7935000000,
+    "parcel": 8,
+    "detector": "all",
+    "kind": "resolved",
+    "reason": "Late confirmation \u00b7 Bin A",
+    "value": null,
+    "limit": null,
+    "observation_seq": 654
+  },
+  {
+    "t": 8830000000,
+    "parcel": 9,
+    "detector": "all",
+    "kind": "destination",
+    "reason": "Reported B, observed A",
+    "value": null,
+    "limit": null,
+    "observation_seq": 736
+  },
+  {
+    "t": 9830000000,
+    "parcel": 10,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin B confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 818
+  },
+  {
+    "t": 10460040833,
+    "parcel": 11,
+    "detector": "D1",
+    "kind": "motion",
+    "reason": "Movement outside tolerance",
+    "value": 0.6145087010027055,
+    "limit": 0.6089434487372287,
+    "observation_seq": 865
+  },
+  {
+    "t": 10460040833,
+    "parcel": 11,
+    "detector": "D3",
+    "kind": "motion",
+    "reason": "Movement outside tolerance",
+    "value": 0.6145087010027055,
+    "limit": 0.6113527818165778,
+    "observation_seq": 865
+  },
+  {
+    "t": 10830000000,
+    "parcel": 11,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin B confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 900
+  },
+  {
+    "t": 11880000000,
+    "parcel": 12,
+    "detector": "all",
+    "kind": "warning",
+    "reason": "Bin confirmation overdue",
+    "value": null,
+    "limit": null,
+    "observation_seq": 981
+  },
+  {
+    "t": 11935000000,
+    "parcel": 12,
+    "detector": "all",
+    "kind": "destination",
+    "reason": "Reported B, observed A",
+    "value": null,
+    "limit": null,
+    "observation_seq": 982
+  },
+  {
+    "t": 12310245005,
+    "parcel": 13,
+    "detector": "D1",
+    "kind": "motion",
+    "reason": "Movement outside tolerance",
+    "value": 10.068137372233764,
+    "limit": 0.6089434487372287,
+    "observation_seq": 1014
+  },
+  {
+    "t": 12310245005,
+    "parcel": 13,
+    "detector": "D2",
+    "kind": "motion",
+    "reason": "Movement outside tolerance",
+    "value": 10.068150372233763,
+    "limit": 0.42428183523800556,
+    "observation_seq": 1014
+  },
+  {
+    "t": 12310245005,
+    "parcel": 13,
+    "detector": "D3",
+    "kind": "motion",
+    "reason": "Instant and sustained movement deviation",
+    "value": 10.068137372233764,
+    "limit": 0.6113527818165778,
+    "observation_seq": 1014,
+    "rolling_mm": 1.1234852207392834,
+    "rolling_limit_mm": 0.2832354610316008
+  },
+  {
+    "t": 12310245005,
+    "parcel": 13,
+    "detector": "D4",
+    "kind": "motion",
+    "reason": "Instant and sustained movement deviation",
+    "value": 10.068150372233763,
+    "limit": 0.42428183523800556,
+    "observation_seq": 1014,
+    "rolling_mm": 1.1038186073532263,
+    "rolling_limit_mm": 0.19690597100249574
+  },
+  {
+    "t": 12830000000,
+    "parcel": 13,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin A confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1064
+  },
+  {
+    "t": 13880000000,
+    "parcel": 14,
+    "detector": "all",
+    "kind": "warning",
+    "reason": "Bin confirmation overdue",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1145
+  },
+  {
+    "t": 14830000000,
+    "parcel": 15,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin B confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1227
+  },
+  {
+    "t": 15880000000,
+    "parcel": 16,
+    "detector": "all",
+    "kind": "warning",
+    "reason": "Bin confirmation overdue",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1308
+  },
+  {
+    "t": 15935000000,
+    "parcel": 16,
+    "detector": "all",
+    "kind": "resolved",
+    "reason": "Late confirmation \u00b7 Bin A",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1309
+  },
+  {
+    "t": 16830000000,
+    "parcel": 17,
+    "detector": "all",
+    "kind": "destination",
+    "reason": "Reported B, observed A",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1391
+  },
+  {
+    "t": 17830000000,
+    "parcel": 18,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin B confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1473
+  },
+  {
+    "t": 18830000000,
+    "parcel": 19,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin B confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1555
+  },
+  {
+    "t": 19880000000,
+    "parcel": 20,
+    "detector": "all",
+    "kind": "warning",
+    "reason": "Bin confirmation overdue",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1636
+  },
+  {
+    "t": 19935000000,
+    "parcel": 20,
+    "detector": "all",
+    "kind": "destination",
+    "reason": "Reported B, observed A",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1637
+  },
+  {
+    "t": 20310243557,
+    "parcel": 21,
+    "detector": "D1",
+    "kind": "motion",
+    "reason": "Movement outside tolerance",
+    "value": 10.045775255956585,
+    "limit": 0.6089434487372287,
+    "observation_seq": 1669
+  },
+  {
+    "t": 20310243557,
+    "parcel": 21,
+    "detector": "D2",
+    "kind": "motion",
+    "reason": "Movement outside tolerance",
+    "value": 9.993882255956585,
+    "limit": 0.42428183523800556,
+    "observation_seq": 1669
+  },
+  {
+    "t": 20310243557,
+    "parcel": 21,
+    "detector": "D3",
+    "kind": "motion",
+    "reason": "Instant and sustained movement deviation",
+    "value": 10.045775255956585,
+    "limit": 0.6113527818165778,
+    "observation_seq": 1669,
+    "rolling_mm": 1.048770163580369,
+    "rolling_limit_mm": 0.2832354610316008
+  },
+  {
+    "t": 20310243557,
+    "parcel": 21,
+    "detector": "D4",
+    "kind": "motion",
+    "reason": "Instant and sustained movement deviation",
+    "value": 9.993882255956585,
+    "limit": 0.42428183523800556,
+    "observation_seq": 1669,
+    "rolling_mm": 1.043508970481577,
+    "rolling_limit_mm": 0.19690597100249574
+  },
+  {
+    "t": 20830000000,
+    "parcel": 21,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin A confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1719
+  },
+  {
+    "t": 21880000000,
+    "parcel": 22,
+    "detector": "all",
+    "kind": "warning",
+    "reason": "Bin confirmation overdue",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1800
+  },
+  {
+    "t": 22830000000,
+    "parcel": 23,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin B confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1882
+  },
+  {
+    "t": 23880000000,
+    "parcel": 24,
+    "detector": "all",
+    "kind": "warning",
+    "reason": "Bin confirmation overdue",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1963
+  },
+  {
+    "t": 23935000000,
+    "parcel": 24,
+    "detector": "all",
+    "kind": "resolved",
+    "reason": "Late confirmation \u00b7 Bin A",
+    "value": null,
+    "limit": null,
+    "observation_seq": 1964
+  },
+  {
+    "t": 24830000000,
+    "parcel": 25,
+    "detector": "all",
+    "kind": "destination",
+    "reason": "Reported B, observed A",
+    "value": null,
+    "limit": null,
+    "observation_seq": 2046
+  },
+  {
+    "t": 25830000000,
+    "parcel": 26,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin B confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 2128
+  },
+  {
+    "t": 26410242299,
+    "parcel": 27,
+    "detector": "D4",
+    "kind": "motion",
+    "reason": "Sustained movement deviation",
+    "value": 0.20311644412584684,
+    "limit": 0.19690597100249574,
+    "observation_seq": 2170
+  },
+  {
+    "t": 26830000000,
+    "parcel": 27,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin B confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 2210
+  },
+  {
+    "t": 27880000000,
+    "parcel": 28,
+    "detector": "all",
+    "kind": "warning",
+    "reason": "Bin confirmation overdue",
+    "value": null,
+    "limit": null,
+    "observation_seq": 2291
+  },
+  {
+    "t": 27935000000,
+    "parcel": 28,
+    "detector": "all",
+    "kind": "destination",
+    "reason": "Reported B, observed A",
+    "value": null,
+    "limit": null,
+    "observation_seq": 2292
+  },
+  {
+    "t": 28310237598,
+    "parcel": 29,
+    "detector": "D1",
+    "kind": "motion",
+    "reason": "Movement outside tolerance",
+    "value": 10.13095167965406,
+    "limit": 0.6089434487372287,
+    "observation_seq": 2324
+  },
+  {
+    "t": 28310237598,
+    "parcel": 29,
+    "detector": "D2",
+    "kind": "motion",
+    "reason": "Movement outside tolerance",
+    "value": 10.12419467965406,
+    "limit": 0.42428183523800556,
+    "observation_seq": 2324
+  },
+  {
+    "t": 28310237598,
+    "parcel": 29,
+    "detector": "D3",
+    "kind": "motion",
+    "reason": "Instant and sustained movement deviation",
+    "value": 10.13095167965406,
+    "limit": 0.6113527818165778,
+    "observation_seq": 2324,
+    "rolling_mm": 1.125808024577907,
+    "rolling_limit_mm": 0.2832354610316008
+  },
+  {
+    "t": 28310237598,
+    "parcel": 29,
+    "detector": "D4",
+    "kind": "motion",
+    "reason": "Instant and sustained movement deviation",
+    "value": 10.12419467965406,
+    "limit": 0.42428183523800556,
+    "observation_seq": 2324,
+    "rolling_mm": 1.108261213083859,
+    "rolling_limit_mm": 0.19690597100249574
+  },
+  {
+    "t": 28830000000,
+    "parcel": 29,
+    "detector": "all",
+    "kind": "verified",
+    "reason": "Bin A confirmed",
+    "value": null,
+    "limit": null,
+    "observation_seq": 2374
+  },
+  {
+    "t": 29880000000,
+    "parcel": 30,
+    "detector": "all",
+    "kind": "warning",
+    "reason": "Bin confirmation overdue",
+    "value": null,
+    "limit": null,
+    "observation_seq": 2455
+  }
+]

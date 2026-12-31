@@ -1,0 +1,10 @@
+{
+  "runtime": "openplc_podman",
+  "mode": "podman",
+  "protocol": "modbus_tcp",
+  "period_ns": 10000000,
+  "count": 600,
+  "output_mismatches": 0,
+  "sha256": "86a2af86407f36124c2513a15051ff71619e325e04cc7640680f424c770fe03e",
+  "recorded_at": "2026-12-31T11:48:45+0530"
+}

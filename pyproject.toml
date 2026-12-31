@@ -1,0 +1,12 @@
+[project]
+name = "chronoplc"
+version = "1.0.0"
+description = "Reproducible timing and integrity monitoring for a simulated conveyor"
+requires-python = ">=3.12,<3.13"
+dynamic = ["dependencies"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "src"]
+testpaths = ["tests"]
+[tool.ruff]
+line-length = 100

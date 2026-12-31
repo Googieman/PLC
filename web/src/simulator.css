@@ -1,0 +1,718 @@
+.sim {
+  font-size: 13px;
+}
+.sim .card {
+  min-width: 0;
+  overflow: hidden;
+}
+.sim button {
+  font-size: 13px;
+}
+.sim select,
+.sim input[type="number"] {
+  background: white;
+  border: 1px solid #dbe0ec;
+  border-radius: 7px;
+  font-size: 12px;
+  padding: 7px;
+  color: #384562;
+}
+.sim .primary,
+.sim .secondary {
+  padding: 9px 13px;
+}
+.sim button:not(.primary, .sel, .pin, .unitname, .tog):enabled:hover {
+  color: #6247d0;
+}
+.simbar,
+.flexbar,
+.segments,
+.simnotice,
+.simhealth,
+.circuitinfo,
+.simstats,
+.bitrow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.simbar {
+  padding: 12px 17px;
+  margin-bottom: 15px;
+  gap: 19px;
+}
+.sim .spacer {
+  flex: 1;
+}
+.simread {
+  background: #f2f4fa;
+  padding: 7px 10px;
+  border-radius: 6px;
+  font: 12px var(--mono);
+}
+.simnotice {
+  padding: 12px 15px;
+  background: #fff1d9;
+  color: #814506;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  justify-content: space-between;
+}
+.simgrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 354px;
+  gap: 16px;
+  align-items: start;
+}
+.simtabs {
+  padding: 0 17px;
+  border-bottom: 1px solid var(--line);
+  gap: 19px;
+}
+.simtabs > button {
+  height: 49px;
+  color: #65718a;
+  position: relative;
+}
+.simtabs .sel {
+  color: #6146d9;
+}
+.simtabs .sel:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  height: 3px;
+  left: 0;
+  right: 0;
+  background: #7355e7;
+  border-radius: 6px;
+}
+.simcount {
+  background: #fff0ed;
+  color: #b83338;
+  padding: 2px 6px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+.palette,
+.slim {
+  padding: 13px 17px;
+}
+.palette button {
+  font-size: 12px;
+}
+.tray {
+  background: #f4f5ff;
+  border-top: 1px solid #ebeaf8;
+}
+.tray button {
+  color: #5949a4;
+}
+.diagram {
+  position: relative;
+  background:
+    radial-gradient(#35475f 0.8px, transparent 1px) 0 0/18px 18px,
+    #122136;
+  overflow: auto;
+  height: 438px;
+  scrollbar-width: thin;
+  scrollbar-color: #5f7696 #1a2d44;
+}
+.drawing {
+  position: relative;
+  transform-origin: 0 0;
+}
+.circuitwire {
+  cursor: pointer;
+  fill: none;
+}
+.circuitwire .visible {
+  stroke: #8098b7;
+  stroke-width: 2.5;
+}
+.circuitwire.on .visible {
+  stroke: #44ebbf;
+  stroke-dasharray: 8 4;
+  animation: flow 0.5s linear infinite;
+}
+.circuitwire.picked .visible,
+.circuitwire:hover .visible {
+  stroke: #ffbe65;
+  stroke-width: 4;
+}
+@keyframes flow {
+  to {
+    stroke-dashoffset: -12;
+  }
+}
+.device {
+  position: absolute;
+  background: #23364f;
+  color: white;
+  border: 1px solid #557291;
+  border-radius: 9px;
+  box-shadow: 0 5px 14px #040e202e;
+  user-select: none;
+}
+.device.chosenDevice {
+  outline: 2px solid #ae9dff;
+  outline-offset: 2px;
+}
+.sim .unitname {
+  display: flex;
+  justify-content: start;
+  padding: 0 10px;
+  height: 37px;
+  width: 100%;
+  font-size: 12px;
+  cursor: grab;
+  touch-action: none;
+  background: #304763;
+  border-radius: 8px 8px 0 0;
+}
+.unitname svg {
+  color: #b6c8ff;
+}
+.unitname b {
+  font-weight: 580;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.unitname small {
+  margin-left: auto;
+  font: 11px var(--mono);
+  color: #adc3df;
+}
+.lit .unitname svg {
+  color: #ffdb65;
+  filter: drop-shadow(0 0 5px #ffbc29);
+}
+.pinlist {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 5px;
+}
+.sim .pin {
+  position: relative;
+  display: flex;
+  height: 28px;
+  font: 12px var(--mono);
+  color: #c3d4ed;
+  justify-content: start;
+  padding-left: 14px;
+}
+.sim .pin.out {
+  justify-content: end;
+  padding-left: 0;
+  padding-right: 14px;
+  width: 100%;
+}
+.sim .pin i {
+  position: absolute;
+  background: #203651;
+  border: 2px solid #9eb4cf;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  left: -7px;
+  box-shadow: 0 0 0 2px #152338;
+}
+.sim .pin.out i {
+  left: auto;
+  right: -7px;
+  border-radius: 4px;
+}
+.sim .pin.high {
+  color: #83f3d0;
+}
+.sim .pin.high i {
+  background: #45e5b8;
+  border-color: #baffef;
+}
+.sim .pin:hover i,
+.sim .selectedpin i {
+  border-color: #ffe4bc;
+  background: #ffb449;
+  transform: scale(1.2);
+}
+.sim .tog,
+.sim .chipedit {
+  position: absolute;
+  border-radius: 6px;
+  background: #415676;
+  color: white;
+  font-size: 11px;
+  left: 14px;
+  top: 44px;
+  padding: 5px 11px;
+}
+.sim .tog.yes {
+  background: #1d826d;
+}
+.sim .chipedit {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  background: #4f478c;
+}
+.blankhint {
+  color: #bbcde9;
+  padding: 55px 28px;
+}
+.circuitinfo {
+  min-height: 53px;
+  padding: 13px 17px;
+  color: #546581;
+  gap: 9px;
+  font-size: 12px;
+}
+.circuitinfo button,
+.connections button {
+  color: #654bcf;
+  font-size: 12px;
+}
+.connections {
+  padding: 15px 17px;
+  border-top: 1px solid var(--line);
+  color: #51617e;
+  font-size: 12px;
+}
+.connections summary {
+  cursor: pointer;
+  font-weight: 540;
+}
+.connections > div {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  justify-content: space-between;
+}
+.simside .palette {
+  min-height: 49px;
+}
+.runled {
+  font-size: 12px;
+  color: #687995;
+}
+.runled:before {
+  content: "";
+  display: inline-block;
+  height: 7px;
+  width: 7px;
+  background: currentColor;
+  border-radius: 100%;
+  margin-right: 6px;
+}
+.runled.go {
+  color: #138368;
+}
+.miniPlant {
+  background: #1b2a40;
+  line-height: 0;
+  aspect-ratio: 840/340;
+}
+.miniPlant svg {
+  height: 100%;
+  width: 100%;
+}
+.simstats {
+  justify-content: space-between;
+  padding: 13px 15px;
+  color: #697792;
+  font-size: 12px;
+}
+.simstats b {
+  color: #1c2e47;
+  font-size: 14px;
+  margin-left: 3px;
+}
+.simhealth {
+  margin: 0 14px 15px;
+  background: #e9faf3;
+  color: #13705b;
+  border-radius: 7px;
+  padding: 10px;
+  font-size: 12px;
+  gap: 6px;
+  flex-wrap: nowrap;
+}
+.simhealth svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+.simhealth[data-warning="true"] {
+  color: #ae382d;
+  background: #fff1ef;
+}
+.simhealth button {
+  margin-left: auto;
+  font-size: 12px;
+  text-decoration: underline;
+}
+.segments {
+  gap: 3px;
+  background: #f0f2f8;
+  padding: 4px;
+  border-radius: 8px;
+}
+.simside .segments {
+  margin: 0 14px;
+}
+.sim .segments button {
+  color: #657390;
+  font-size: 12px;
+  padding: 8px 12px;
+  flex: 1;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+.sim .segments .sel {
+  background: white;
+  color: #5e45c8;
+  box-shadow: 0 1px 5px #22376316;
+}
+.faultpad,
+.watchpad {
+  padding: 14px;
+}
+.faultpad .flexbar,
+.watchpad .flexbar {
+  justify-content: space-between;
+}
+.faultgrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+.sim .faultgrid button {
+  border: 1px solid #dfe2ef;
+  border-radius: 7px;
+  min-height: 40px;
+  font-size: 12px;
+  color: #364662;
+  justify-content: start;
+  padding: 7px 9px;
+  gap: 7px;
+  text-align: left;
+}
+.faultgrid button:before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #b7c1d3;
+  flex-shrink: 0;
+}
+.sim .faultgrid button[aria-pressed="true"] {
+  background: #fff1ec;
+  border-color: #f5b2a1;
+  color: #b03a25;
+}
+.faultgrid button[aria-pressed="true"]:before {
+  background: #f06d52;
+}
+.sim .faultpad p,
+.simfoot,
+.ld p {
+  font-size: 12px;
+  margin-top: 13px;
+}
+.watchpad > div {
+  margin-bottom: 13px;
+  font-size: 12px;
+}
+.bitrow {
+  gap: 5px;
+  margin-top: 5px;
+}
+.bitrow span {
+  background: #eef1f7;
+  padding: 4px 6px;
+  border-radius: 5px;
+  font: 11px var(--mono);
+}
+.bitrow .high {
+  background: #cef3e5;
+  color: #096453;
+}
+.ld,
+.simlog {
+  border-top: 1px solid var(--line);
+  padding-bottom: 18px;
+}
+.ld .slim {
+  justify-content: flex-end;
+}
+.ld .slim .segments {
+  margin-right: auto;
+}
+.rungs,
+.ld > p,
+.ld > pre {
+  margin: 0 17px;
+}
+.ld textarea {
+  width: calc(100% - 34px);
+  margin: 0 17px 14px;
+  border: 0;
+  resize: vertical;
+  min-height: 275px;
+  background: #14253b;
+  color: #c8f4e8;
+  font: 14px/1.8 var(--mono);
+  border-radius: 8px;
+  padding: 16px;
+}
+.ld > pre {
+  margin-top: 12px;
+  background: #f5f6fb;
+  padding: 12px;
+}
+.rung {
+  margin-bottom: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.rung > .flexbar {
+  background: #f6f8fc;
+  padding: 9px 13px;
+}
+.rung > .flexbar code {
+  font-size: 11px;
+  color: #566586;
+  margin-right: auto;
+}
+.sim .rung button {
+  font-size: 12px;
+}
+.rungscroll {
+  overflow-x: auto;
+  padding: 12px;
+}
+.ladderline,
+.branch,
+.contact {
+  display: flex;
+  align-items: center;
+}
+.ladderline {
+  border-left: 3px solid #66778e;
+  border-right: 3px solid #66778e;
+  min-width: max-content;
+}
+.branches {
+  border-right: 2px solid #91a2bf;
+}
+.branch {
+  gap: 8px;
+  position: relative;
+  isolation: isolate;
+  padding: 6px 10px;
+}
+.branch:before,
+.crossbar {
+  height: 2px;
+  background: #a4b1c3;
+}
+.branch:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: -1;
+}
+.crossbar {
+  flex: 1;
+  min-width: 24px;
+}
+.contact,
+.series {
+  padding: 6px;
+  background: #edf0f7;
+  color: #53647f;
+  border-radius: 6px;
+  gap: 4px;
+}
+.contact.hot {
+  background: #cef6e9;
+  color: #08775b;
+}
+.contact button:first-child,
+.coil b {
+  font: 14px var(--mono);
+}
+.contact button:last-child svg {
+  width: 13px;
+}
+.contact select,
+.contact input {
+  padding: 4px;
+  font: 12px var(--mono);
+}
+.coil input {
+  width: 73px;
+}
+.simrow {
+  display: grid;
+  grid-template-columns: 145px 100px 1fr;
+  gap: 8px;
+  padding: 13px 17px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.simrow b {
+  color: #6550b8;
+}
+.simlog {
+  max-height: 620px;
+  overflow: auto;
+}
+@media (max-width: 1190px) {
+  .top,
+  nav {
+    gap: 16px;
+  }
+  .local {
+    display: none;
+  }
+  .simgrid {
+    grid-template-columns: minmax(0, 1fr) 322px;
+  }
+}
+@media (max-width: 960px) {
+  .simgrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .simside .miniPlant {
+    max-height: 250px;
+    display: flex;
+    justify-content: center;
+  }
+  .simside .miniPlant svg {
+    width: auto;
+    max-width: 100%;
+  }
+  .simside .faultgrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .simtabs {
+    gap: 10px;
+  }
+  .top {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 12px;
+  }
+  nav {
+    order: 3;
+    height: 42px;
+    width: 100%;
+  }
+}
+@media (max-width: 680px) {
+  nav {
+    gap: 7px;
+    overflow: auto;
+  }
+  nav button {
+    font-size: 11px;
+  }
+  .simbar {
+    gap: 12px;
+  }
+  .simrow {
+    grid-template-columns: 1fr 1fr;
+  }
+  .simrow span {
+    grid-column: 1/-1;
+  }
+  .simtabs > button {
+    font-size: 12px;
+  }
+  .simtabs {
+    gap: 9px;
+    padding: 0 9px;
+  }
+  .palette {
+    gap: 10px;
+  }
+  .diagram {
+    height: 380px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .circuitwire.on .visible {
+    animation: none;
+  }
+}
+
+.currentFaults {
+  margin: 0 15px 15px;
+  font-size: 12px;
+  color: #974023;
+}
+.currentFaults summary {
+  cursor: pointer;
+}
+.currentFaults p {
+  font-size: 12px;
+}
+.simstats {
+  gap: 5px;
+}
+.sim select {
+  appearance: auto;
+}
+.sim .simstats span:first-child {
+  color: #6552cb;
+  font-weight: 600;
+}
+@media (max-width: 420px) {
+  .simstats {
+    flex-wrap: wrap;
+  }
+  .simstats span {
+    font-size: 11px;
+  }
+  .sim .simtabs button {
+    font-size: 11px;
+  }
+}
+.circuitwire.broken .visible {
+  animation: none;
+  stroke: #ff856d;
+  stroke-dasharray: 5 6;
+}
+.probe {
+  margin: 0 16px 12px;
+  padding: 14px;
+  background: #142339;
+  border-radius: 8px;
+  color: #e2ecff;
+}
+.probe > div {
+  display: grid;
+  grid-template-columns: 50px minmax(0, 1fr) 14px;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 7px;
+}
+.probe svg {
+  width: 100%;
+  height: 22px;
+  background: repeating-linear-gradient(
+    90deg,
+    #253950 0 1px,
+    transparent 1px 6.25%
+  );
+}
+.probe small {
+  color: #aabed6;
+  font-size: 11px;
+}

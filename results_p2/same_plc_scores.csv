@@ -1,0 +1,21 @@
+runtime,label,holdout,detector,fa1000,recall,precision,f1,detected,incidents,false,clean,delay_ms
+classicladder_bare,LinuxCNC ClassicLadder,False,D1,9.92,0.6875,0.9296,0.7904,66,96,5,504,30.0
+classicladder_bare,LinuxCNC ClassicLadder,False,D2,19.84,0.7708,0.881,0.8222,74,96,10,504,30.0
+classicladder_bare,LinuxCNC ClassicLadder,False,D3,0.0,0.6667,1.0,0.8,64,96,0,504,20.12
+classicladder_bare,LinuxCNC ClassicLadder,False,D4,19.84,0.7917,0.8837,0.8352,76,96,10,504,30.0
+openplc_podman,OpenPLC v3 (Podman),False,D1,0.0,0.6667,1.0,0.8,64,96,0,504,20.85
+openplc_podman,OpenPLC v3 (Podman),False,D2,0.0,0.6875,1.0,0.8148,66,96,0,504,30.0
+openplc_podman,OpenPLC v3 (Podman),False,D3,0.0,0.6667,1.0,0.8,64,96,0,504,20.85
+openplc_podman,OpenPLC v3 (Podman),False,D4,0.0,0.6875,1.0,0.8148,66,96,0,504,30.0
+openplc_loaded,OpenPLC v3 (Loaded),False,D1,73.41,0.6354,0.5922,0.6131,61,96,37,504,140.93
+openplc_loaded,OpenPLC v3 (Loaded),False,D2,37.7,0.7917,0.7755,0.7835,76,96,19,504,30.0
+openplc_loaded,OpenPLC v3 (Loaded),False,D3,73.41,0.6562,0.6117,0.6332,63,96,37,504,65.89
+openplc_loaded,OpenPLC v3 (Loaded),False,D4,37.7,0.8958,0.7963,0.8431,86,96,19,504,30.0
+beremiz_bare,Beremiz / MatIEC (C),False,D1,19.84,0.6771,0.8667,0.7602,65,96,10,504,30.0
+beremiz_bare,Beremiz / MatIEC (C),False,D2,29.76,0.7604,0.8295,0.7935,73,96,15,504,30.0
+beremiz_bare,Beremiz / MatIEC (C),False,D3,19.84,0.6875,0.8684,0.7674,66,96,10,504,30.0
+beremiz_bare,Beremiz / MatIEC (C),False,D4,49.6,0.8438,0.7642,0.802,81,96,25,504,30.0
+forte_podman,4diac FORTE (IEC 61499),True,D1,9.92,0.6667,0.9275,0.7758,64,96,5,504,20.15
+forte_podman,4diac FORTE (IEC 61499),True,D2,0.0,0.6979,1.0,0.8221,67,96,0,504,30.0
+forte_podman,4diac FORTE (IEC 61499),True,D3,19.84,0.6667,0.8649,0.7529,64,96,10,504,20.15
+forte_podman,4diac FORTE (IEC 61499),True,D4,0.0,0.7188,1.0,0.8364,69,96,0,504,30.0

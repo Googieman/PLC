@@ -1,0 +1,15 @@
+loadrt threads name1=chrono period1=10000000
+loadrt classicladder_rt
+loadrt timedelta
+loadrt sampler depth=2048 cfg=ssbbbb
+addf timedelta.0 chrono
+addf classicladder.0.refresh chrono
+addf sampler.0 chrono
+net delta timedelta.0.out => sampler.0.pin.0
+net count classicladder.0.s32out-00 => sampler.0.pin.1
+net flag0 classicladder.0.in-00 sampler.0.pin.2
+net flag1 classicladder.0.in-01 sampler.0.pin.3
+net flag2 classicladder.0.out-00 sampler.0.pin.4
+net flag3 classicladder.0.out-01 sampler.0.pin.5
+loadusr -w classicladder --nogui ../plc/sorter.clp
+start

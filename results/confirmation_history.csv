@@ -1,0 +1,2251 @@
+model,scenario,rep,parcel,t,kind,reason
+reference,conflict,9,1,830000000,destination,"Reported B, observed A"
+reference,conflict,9,5,4830000000,destination,"Reported B, observed A"
+reference,conflict,9,9,8830000000,destination,"Reported B, observed A"
+reference,conflict,9,13,12830000000,destination,"Reported B, observed A"
+reference,conflict,9,17,16830000000,destination,"Reported B, observed A"
+reference,conflict,9,21,20830000000,destination,"Reported B, observed A"
+reference,conflict,9,25,24830000000,destination,"Reported B, observed A"
+reference,conflict,9,29,28830000000,destination,"Reported B, observed A"
+reference,conflict,9,33,32830000000,destination,"Reported B, observed A"
+reference,conflict,9,37,36830000000,destination,"Reported B, observed A"
+reference,conflict,9,41,40830000000,destination,"Reported B, observed A"
+reference,conflict,9,45,44830000000,destination,"Reported B, observed A"
+reference,conflict,9,49,48830000000,destination,"Reported B, observed A"
+reference,conflict,9,53,52830000000,destination,"Reported B, observed A"
+reference,conflict,9,57,56830000000,destination,"Reported B, observed A"
+correlated,conflict,9,1,830000000,destination,"Reported B, observed A"
+correlated,conflict,9,5,4830000000,destination,"Reported B, observed A"
+correlated,conflict,9,9,8830000000,destination,"Reported B, observed A"
+correlated,conflict,9,13,12830000000,destination,"Reported B, observed A"
+correlated,conflict,9,17,16830000000,destination,"Reported B, observed A"
+correlated,conflict,9,21,20830000000,destination,"Reported B, observed A"
+correlated,conflict,9,25,24830000000,destination,"Reported B, observed A"
+correlated,conflict,9,29,28830000000,destination,"Reported B, observed A"
+correlated,conflict,9,33,32830000000,destination,"Reported B, observed A"
+correlated,conflict,9,37,36830000000,destination,"Reported B, observed A"
+correlated,conflict,9,41,40830000000,destination,"Reported B, observed A"
+correlated,conflict,9,45,44830000000,destination,"Reported B, observed A"
+correlated,conflict,9,49,48830000000,destination,"Reported B, observed A"
+correlated,conflict,9,53,52830000000,destination,"Reported B, observed A"
+correlated,conflict,9,57,56830000000,destination,"Reported B, observed A"
+recorded,conflict,9,1,830000000,destination,"Reported B, observed A"
+recorded,conflict,9,5,4830000000,destination,"Reported B, observed A"
+recorded,conflict,9,9,8830000000,destination,"Reported B, observed A"
+recorded,conflict,9,13,12830000000,destination,"Reported B, observed A"
+recorded,conflict,9,17,16830000000,destination,"Reported B, observed A"
+recorded,conflict,9,21,20830000000,destination,"Reported B, observed A"
+recorded,conflict,9,25,24830000000,destination,"Reported B, observed A"
+recorded,conflict,9,29,28830000000,destination,"Reported B, observed A"
+recorded,conflict,9,33,32830000000,destination,"Reported B, observed A"
+recorded,conflict,9,37,36830000000,destination,"Reported B, observed A"
+recorded,conflict,9,41,40830000000,destination,"Reported B, observed A"
+recorded,conflict,9,45,44830000000,destination,"Reported B, observed A"
+recorded,conflict,9,49,48830000000,destination,"Reported B, observed A"
+recorded,conflict,9,53,52830000000,destination,"Reported B, observed A"
+recorded,conflict,9,57,56830000000,destination,"Reported B, observed A"
+independent,conflict,9,1,830000000,destination,"Reported B, observed A"
+independent,conflict,9,5,4830000000,destination,"Reported B, observed A"
+independent,conflict,9,9,8830000000,destination,"Reported B, observed A"
+independent,conflict,9,13,12830000000,destination,"Reported B, observed A"
+independent,conflict,9,17,16830000000,destination,"Reported B, observed A"
+independent,conflict,9,21,20830000000,destination,"Reported B, observed A"
+independent,conflict,9,25,24830000000,destination,"Reported B, observed A"
+independent,conflict,9,29,28830000000,destination,"Reported B, observed A"
+independent,conflict,9,33,32830000000,destination,"Reported B, observed A"
+independent,conflict,9,37,36830000000,destination,"Reported B, observed A"
+independent,conflict,9,41,40830000000,destination,"Reported B, observed A"
+independent,conflict,9,45,44830000000,destination,"Reported B, observed A"
+independent,conflict,9,49,48830000000,destination,"Reported B, observed A"
+independent,conflict,9,53,52830000000,destination,"Reported B, observed A"
+independent,conflict,9,57,56830000000,destination,"Reported B, observed A"
+fixed,conflict,9,1,830000000,destination,"Reported B, observed A"
+fixed,conflict,9,5,4830000000,destination,"Reported B, observed A"
+fixed,conflict,9,9,8830000000,destination,"Reported B, observed A"
+fixed,conflict,9,13,12830000000,destination,"Reported B, observed A"
+fixed,conflict,9,17,16830000000,destination,"Reported B, observed A"
+fixed,conflict,9,21,20830000000,destination,"Reported B, observed A"
+fixed,conflict,9,25,24830000000,destination,"Reported B, observed A"
+fixed,conflict,9,29,28830000000,destination,"Reported B, observed A"
+fixed,conflict,9,33,32830000000,destination,"Reported B, observed A"
+fixed,conflict,9,37,36830000000,destination,"Reported B, observed A"
+fixed,conflict,9,41,40830000000,destination,"Reported B, observed A"
+fixed,conflict,9,45,44830000000,destination,"Reported B, observed A"
+fixed,conflict,9,49,48830000000,destination,"Reported B, observed A"
+fixed,conflict,9,53,52830000000,destination,"Reported B, observed A"
+fixed,conflict,9,57,56830000000,destination,"Reported B, observed A"
+reference,delay,9,1,880000000,warning,Bin confirmation overdue
+reference,delay,9,1,935000000,resolved,Late confirmation · Bin A
+reference,delay,9,5,4880000000,warning,Bin confirmation overdue
+reference,delay,9,5,4935000000,resolved,Late confirmation · Bin A
+reference,delay,9,9,8880000000,warning,Bin confirmation overdue
+reference,delay,9,9,8935000000,resolved,Late confirmation · Bin A
+reference,delay,9,13,12880000000,warning,Bin confirmation overdue
+reference,delay,9,13,12935000000,resolved,Late confirmation · Bin A
+reference,delay,9,17,16880000000,warning,Bin confirmation overdue
+reference,delay,9,17,16935000000,resolved,Late confirmation · Bin A
+reference,delay,9,21,20880000000,warning,Bin confirmation overdue
+reference,delay,9,21,20935000000,resolved,Late confirmation · Bin A
+reference,delay,9,25,24880000000,warning,Bin confirmation overdue
+reference,delay,9,25,24935000000,resolved,Late confirmation · Bin A
+reference,delay,9,29,28880000000,warning,Bin confirmation overdue
+reference,delay,9,29,28935000000,resolved,Late confirmation · Bin A
+reference,delay,9,33,32880000000,warning,Bin confirmation overdue
+reference,delay,9,33,32935000000,resolved,Late confirmation · Bin A
+reference,delay,9,37,36880000000,warning,Bin confirmation overdue
+reference,delay,9,37,36935000000,resolved,Late confirmation · Bin A
+reference,delay,9,41,40880000000,warning,Bin confirmation overdue
+reference,delay,9,41,40935000000,resolved,Late confirmation · Bin A
+reference,delay,9,45,44880000000,warning,Bin confirmation overdue
+reference,delay,9,45,44935000000,resolved,Late confirmation · Bin A
+reference,delay,9,49,48880000000,warning,Bin confirmation overdue
+reference,delay,9,49,48935000000,resolved,Late confirmation · Bin A
+reference,delay,9,53,52880000000,warning,Bin confirmation overdue
+reference,delay,9,53,52935000000,resolved,Late confirmation · Bin A
+reference,delay,9,57,56880000000,warning,Bin confirmation overdue
+reference,delay,9,57,56935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,1,880000000,warning,Bin confirmation overdue
+correlated,delay,9,1,935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,5,4880000000,warning,Bin confirmation overdue
+correlated,delay,9,5,4935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,9,8880000000,warning,Bin confirmation overdue
+correlated,delay,9,9,8935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,13,12880000000,warning,Bin confirmation overdue
+correlated,delay,9,13,12935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,17,16880000000,warning,Bin confirmation overdue
+correlated,delay,9,17,16935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,21,20880000000,warning,Bin confirmation overdue
+correlated,delay,9,21,20935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,25,24880000000,warning,Bin confirmation overdue
+correlated,delay,9,25,24935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,29,28880000000,warning,Bin confirmation overdue
+correlated,delay,9,29,28935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,33,32880000000,warning,Bin confirmation overdue
+correlated,delay,9,33,32935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,37,36880000000,warning,Bin confirmation overdue
+correlated,delay,9,37,36935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,41,40880000000,warning,Bin confirmation overdue
+correlated,delay,9,41,40935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,45,44880000000,warning,Bin confirmation overdue
+correlated,delay,9,45,44935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,49,48880000000,warning,Bin confirmation overdue
+correlated,delay,9,49,48935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,53,52880000000,warning,Bin confirmation overdue
+correlated,delay,9,53,52935000000,resolved,Late confirmation · Bin A
+correlated,delay,9,57,56880000000,warning,Bin confirmation overdue
+correlated,delay,9,57,56935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,1,880000000,warning,Bin confirmation overdue
+recorded,delay,9,1,935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,5,4880000000,warning,Bin confirmation overdue
+recorded,delay,9,5,4935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,9,8880000000,warning,Bin confirmation overdue
+recorded,delay,9,9,8935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,13,12880000000,warning,Bin confirmation overdue
+recorded,delay,9,13,12935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,17,16880000000,warning,Bin confirmation overdue
+recorded,delay,9,17,16935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,21,20880000000,warning,Bin confirmation overdue
+recorded,delay,9,21,20935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,25,24880000000,warning,Bin confirmation overdue
+recorded,delay,9,25,24935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,29,28880000000,warning,Bin confirmation overdue
+recorded,delay,9,29,28935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,33,32880000000,warning,Bin confirmation overdue
+recorded,delay,9,33,32935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,37,36880000000,warning,Bin confirmation overdue
+recorded,delay,9,37,36935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,41,40880000000,warning,Bin confirmation overdue
+recorded,delay,9,41,40935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,45,44880000000,warning,Bin confirmation overdue
+recorded,delay,9,45,44935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,49,48880000000,warning,Bin confirmation overdue
+recorded,delay,9,49,48935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,53,52880000000,warning,Bin confirmation overdue
+recorded,delay,9,53,52935000000,resolved,Late confirmation · Bin A
+recorded,delay,9,57,56880000000,warning,Bin confirmation overdue
+recorded,delay,9,57,56935000000,resolved,Late confirmation · Bin A
+independent,delay,9,1,880000000,warning,Bin confirmation overdue
+independent,delay,9,1,935000000,resolved,Late confirmation · Bin A
+independent,delay,9,5,4880000000,warning,Bin confirmation overdue
+independent,delay,9,5,4935000000,resolved,Late confirmation · Bin A
+independent,delay,9,9,8880000000,warning,Bin confirmation overdue
+independent,delay,9,9,8935000000,resolved,Late confirmation · Bin A
+independent,delay,9,13,12880000000,warning,Bin confirmation overdue
+independent,delay,9,13,12935000000,resolved,Late confirmation · Bin A
+independent,delay,9,17,16880000000,warning,Bin confirmation overdue
+independent,delay,9,17,16935000000,resolved,Late confirmation · Bin A
+independent,delay,9,21,20880000000,warning,Bin confirmation overdue
+independent,delay,9,21,20935000000,resolved,Late confirmation · Bin A
+independent,delay,9,25,24880000000,warning,Bin confirmation overdue
+independent,delay,9,25,24935000000,resolved,Late confirmation · Bin A
+independent,delay,9,29,28880000000,warning,Bin confirmation overdue
+independent,delay,9,29,28935000000,resolved,Late confirmation · Bin A
+independent,delay,9,33,32880000000,warning,Bin confirmation overdue
+independent,delay,9,33,32935000000,resolved,Late confirmation · Bin A
+independent,delay,9,37,36880000000,warning,Bin confirmation overdue
+independent,delay,9,37,36935000000,resolved,Late confirmation · Bin A
+independent,delay,9,41,40880000000,warning,Bin confirmation overdue
+independent,delay,9,41,40935000000,resolved,Late confirmation · Bin A
+independent,delay,9,45,44880000000,warning,Bin confirmation overdue
+independent,delay,9,45,44935000000,resolved,Late confirmation · Bin A
+independent,delay,9,49,48880000000,warning,Bin confirmation overdue
+independent,delay,9,49,48935000000,resolved,Late confirmation · Bin A
+independent,delay,9,53,52880000000,warning,Bin confirmation overdue
+independent,delay,9,53,52935000000,resolved,Late confirmation · Bin A
+independent,delay,9,57,56880000000,warning,Bin confirmation overdue
+independent,delay,9,57,56935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,1,880000000,warning,Bin confirmation overdue
+fixed,delay,9,1,935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,5,4880000000,warning,Bin confirmation overdue
+fixed,delay,9,5,4935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,9,8880000000,warning,Bin confirmation overdue
+fixed,delay,9,9,8935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,13,12880000000,warning,Bin confirmation overdue
+fixed,delay,9,13,12935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,17,16880000000,warning,Bin confirmation overdue
+fixed,delay,9,17,16935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,21,20880000000,warning,Bin confirmation overdue
+fixed,delay,9,21,20935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,25,24880000000,warning,Bin confirmation overdue
+fixed,delay,9,25,24935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,29,28880000000,warning,Bin confirmation overdue
+fixed,delay,9,29,28935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,33,32880000000,warning,Bin confirmation overdue
+fixed,delay,9,33,32935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,37,36880000000,warning,Bin confirmation overdue
+fixed,delay,9,37,36935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,41,40880000000,warning,Bin confirmation overdue
+fixed,delay,9,41,40935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,45,44880000000,warning,Bin confirmation overdue
+fixed,delay,9,45,44935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,49,48880000000,warning,Bin confirmation overdue
+fixed,delay,9,49,48935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,53,52880000000,warning,Bin confirmation overdue
+fixed,delay,9,53,52935000000,resolved,Late confirmation · Bin A
+fixed,delay,9,57,56880000000,warning,Bin confirmation overdue
+fixed,delay,9,57,56935000000,resolved,Late confirmation · Bin A
+reference,conflict,8,1,830000000,destination,"Reported B, observed A"
+reference,conflict,8,5,4830000000,destination,"Reported B, observed A"
+reference,conflict,8,9,8830000000,destination,"Reported B, observed A"
+reference,conflict,8,13,12830000000,destination,"Reported B, observed A"
+reference,conflict,8,17,16830000000,destination,"Reported B, observed A"
+reference,conflict,8,21,20830000000,destination,"Reported B, observed A"
+reference,conflict,8,25,24830000000,destination,"Reported B, observed A"
+reference,conflict,8,29,28830000000,destination,"Reported B, observed A"
+reference,conflict,8,33,32830000000,destination,"Reported B, observed A"
+reference,conflict,8,37,36830000000,destination,"Reported B, observed A"
+reference,conflict,8,41,40830000000,destination,"Reported B, observed A"
+reference,conflict,8,45,44830000000,destination,"Reported B, observed A"
+reference,conflict,8,49,48830000000,destination,"Reported B, observed A"
+reference,conflict,8,53,52830000000,destination,"Reported B, observed A"
+reference,conflict,8,57,56830000000,destination,"Reported B, observed A"
+correlated,conflict,8,1,830000000,destination,"Reported B, observed A"
+correlated,conflict,8,5,4830000000,destination,"Reported B, observed A"
+correlated,conflict,8,9,8830000000,destination,"Reported B, observed A"
+correlated,conflict,8,13,12830000000,destination,"Reported B, observed A"
+correlated,conflict,8,17,16830000000,destination,"Reported B, observed A"
+correlated,conflict,8,21,20830000000,destination,"Reported B, observed A"
+correlated,conflict,8,25,24830000000,destination,"Reported B, observed A"
+correlated,conflict,8,29,28830000000,destination,"Reported B, observed A"
+correlated,conflict,8,33,32830000000,destination,"Reported B, observed A"
+correlated,conflict,8,37,36830000000,destination,"Reported B, observed A"
+correlated,conflict,8,41,40830000000,destination,"Reported B, observed A"
+correlated,conflict,8,45,44830000000,destination,"Reported B, observed A"
+correlated,conflict,8,49,48830000000,destination,"Reported B, observed A"
+correlated,conflict,8,53,52830000000,destination,"Reported B, observed A"
+correlated,conflict,8,57,56830000000,destination,"Reported B, observed A"
+recorded,conflict,8,1,830000000,destination,"Reported B, observed A"
+recorded,conflict,8,5,4830000000,destination,"Reported B, observed A"
+recorded,conflict,8,9,8830000000,destination,"Reported B, observed A"
+recorded,conflict,8,13,12830000000,destination,"Reported B, observed A"
+recorded,conflict,8,17,16830000000,destination,"Reported B, observed A"
+recorded,conflict,8,21,20830000000,destination,"Reported B, observed A"
+recorded,conflict,8,25,24830000000,destination,"Reported B, observed A"
+recorded,conflict,8,29,28830000000,destination,"Reported B, observed A"
+recorded,conflict,8,33,32830000000,destination,"Reported B, observed A"
+recorded,conflict,8,37,36830000000,destination,"Reported B, observed A"
+recorded,conflict,8,41,40830000000,destination,"Reported B, observed A"
+recorded,conflict,8,45,44830000000,destination,"Reported B, observed A"
+recorded,conflict,8,49,48830000000,destination,"Reported B, observed A"
+recorded,conflict,8,53,52830000000,destination,"Reported B, observed A"
+recorded,conflict,8,57,56830000000,destination,"Reported B, observed A"
+independent,conflict,8,1,830000000,destination,"Reported B, observed A"
+independent,conflict,8,5,4830000000,destination,"Reported B, observed A"
+independent,conflict,8,9,8830000000,destination,"Reported B, observed A"
+independent,conflict,8,13,12830000000,destination,"Reported B, observed A"
+independent,conflict,8,17,16830000000,destination,"Reported B, observed A"
+independent,conflict,8,21,20830000000,destination,"Reported B, observed A"
+independent,conflict,8,25,24830000000,destination,"Reported B, observed A"
+independent,conflict,8,29,28830000000,destination,"Reported B, observed A"
+independent,conflict,8,33,32830000000,destination,"Reported B, observed A"
+independent,conflict,8,37,36830000000,destination,"Reported B, observed A"
+independent,conflict,8,41,40830000000,destination,"Reported B, observed A"
+independent,conflict,8,45,44830000000,destination,"Reported B, observed A"
+independent,conflict,8,49,48830000000,destination,"Reported B, observed A"
+independent,conflict,8,53,52830000000,destination,"Reported B, observed A"
+independent,conflict,8,57,56830000000,destination,"Reported B, observed A"
+fixed,conflict,8,1,830000000,destination,"Reported B, observed A"
+fixed,conflict,8,5,4830000000,destination,"Reported B, observed A"
+fixed,conflict,8,9,8830000000,destination,"Reported B, observed A"
+fixed,conflict,8,13,12830000000,destination,"Reported B, observed A"
+fixed,conflict,8,17,16830000000,destination,"Reported B, observed A"
+fixed,conflict,8,21,20830000000,destination,"Reported B, observed A"
+fixed,conflict,8,25,24830000000,destination,"Reported B, observed A"
+fixed,conflict,8,29,28830000000,destination,"Reported B, observed A"
+fixed,conflict,8,33,32830000000,destination,"Reported B, observed A"
+fixed,conflict,8,37,36830000000,destination,"Reported B, observed A"
+fixed,conflict,8,41,40830000000,destination,"Reported B, observed A"
+fixed,conflict,8,45,44830000000,destination,"Reported B, observed A"
+fixed,conflict,8,49,48830000000,destination,"Reported B, observed A"
+fixed,conflict,8,53,52830000000,destination,"Reported B, observed A"
+fixed,conflict,8,57,56830000000,destination,"Reported B, observed A"
+reference,delay,8,1,880000000,warning,Bin confirmation overdue
+reference,delay,8,1,935000000,resolved,Late confirmation · Bin A
+reference,delay,8,5,4880000000,warning,Bin confirmation overdue
+reference,delay,8,5,4935000000,resolved,Late confirmation · Bin A
+reference,delay,8,9,8880000000,warning,Bin confirmation overdue
+reference,delay,8,9,8935000000,resolved,Late confirmation · Bin A
+reference,delay,8,13,12880000000,warning,Bin confirmation overdue
+reference,delay,8,13,12935000000,resolved,Late confirmation · Bin A
+reference,delay,8,17,16880000000,warning,Bin confirmation overdue
+reference,delay,8,17,16935000000,resolved,Late confirmation · Bin A
+reference,delay,8,21,20880000000,warning,Bin confirmation overdue
+reference,delay,8,21,20935000000,resolved,Late confirmation · Bin A
+reference,delay,8,25,24880000000,warning,Bin confirmation overdue
+reference,delay,8,25,24935000000,resolved,Late confirmation · Bin A
+reference,delay,8,29,28880000000,warning,Bin confirmation overdue
+reference,delay,8,29,28935000000,resolved,Late confirmation · Bin A
+reference,delay,8,33,32880000000,warning,Bin confirmation overdue
+reference,delay,8,33,32935000000,resolved,Late confirmation · Bin A
+reference,delay,8,37,36880000000,warning,Bin confirmation overdue
+reference,delay,8,37,36935000000,resolved,Late confirmation · Bin A
+reference,delay,8,41,40880000000,warning,Bin confirmation overdue
+reference,delay,8,41,40935000000,resolved,Late confirmation · Bin A
+reference,delay,8,45,44880000000,warning,Bin confirmation overdue
+reference,delay,8,45,44935000000,resolved,Late confirmation · Bin A
+reference,delay,8,49,48880000000,warning,Bin confirmation overdue
+reference,delay,8,49,48935000000,resolved,Late confirmation · Bin A
+reference,delay,8,53,52880000000,warning,Bin confirmation overdue
+reference,delay,8,53,52935000000,resolved,Late confirmation · Bin A
+reference,delay,8,57,56880000000,warning,Bin confirmation overdue
+reference,delay,8,57,56935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,1,880000000,warning,Bin confirmation overdue
+correlated,delay,8,1,935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,5,4880000000,warning,Bin confirmation overdue
+correlated,delay,8,5,4935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,9,8880000000,warning,Bin confirmation overdue
+correlated,delay,8,9,8935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,13,12880000000,warning,Bin confirmation overdue
+correlated,delay,8,13,12935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,17,16880000000,warning,Bin confirmation overdue
+correlated,delay,8,17,16935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,21,20880000000,warning,Bin confirmation overdue
+correlated,delay,8,21,20935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,25,24880000000,warning,Bin confirmation overdue
+correlated,delay,8,25,24935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,29,28880000000,warning,Bin confirmation overdue
+correlated,delay,8,29,28935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,33,32880000000,warning,Bin confirmation overdue
+correlated,delay,8,33,32935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,37,36880000000,warning,Bin confirmation overdue
+correlated,delay,8,37,36935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,41,40880000000,warning,Bin confirmation overdue
+correlated,delay,8,41,40935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,45,44880000000,warning,Bin confirmation overdue
+correlated,delay,8,45,44935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,49,48880000000,warning,Bin confirmation overdue
+correlated,delay,8,49,48935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,53,52880000000,warning,Bin confirmation overdue
+correlated,delay,8,53,52935000000,resolved,Late confirmation · Bin A
+correlated,delay,8,57,56880000000,warning,Bin confirmation overdue
+correlated,delay,8,57,56935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,1,880000000,warning,Bin confirmation overdue
+recorded,delay,8,1,935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,5,4880000000,warning,Bin confirmation overdue
+recorded,delay,8,5,4935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,9,8880000000,warning,Bin confirmation overdue
+recorded,delay,8,9,8935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,13,12880000000,warning,Bin confirmation overdue
+recorded,delay,8,13,12935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,17,16880000000,warning,Bin confirmation overdue
+recorded,delay,8,17,16935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,21,20880000000,warning,Bin confirmation overdue
+recorded,delay,8,21,20935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,25,24880000000,warning,Bin confirmation overdue
+recorded,delay,8,25,24935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,29,28880000000,warning,Bin confirmation overdue
+recorded,delay,8,29,28935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,33,32880000000,warning,Bin confirmation overdue
+recorded,delay,8,33,32935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,37,36880000000,warning,Bin confirmation overdue
+recorded,delay,8,37,36935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,41,40880000000,warning,Bin confirmation overdue
+recorded,delay,8,41,40935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,45,44880000000,warning,Bin confirmation overdue
+recorded,delay,8,45,44935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,49,48880000000,warning,Bin confirmation overdue
+recorded,delay,8,49,48935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,53,52880000000,warning,Bin confirmation overdue
+recorded,delay,8,53,52935000000,resolved,Late confirmation · Bin A
+recorded,delay,8,57,56880000000,warning,Bin confirmation overdue
+recorded,delay,8,57,56935000000,resolved,Late confirmation · Bin A
+independent,delay,8,1,880000000,warning,Bin confirmation overdue
+independent,delay,8,1,935000000,resolved,Late confirmation · Bin A
+independent,delay,8,5,4880000000,warning,Bin confirmation overdue
+independent,delay,8,5,4935000000,resolved,Late confirmation · Bin A
+independent,delay,8,9,8880000000,warning,Bin confirmation overdue
+independent,delay,8,9,8935000000,resolved,Late confirmation · Bin A
+independent,delay,8,13,12880000000,warning,Bin confirmation overdue
+independent,delay,8,13,12935000000,resolved,Late confirmation · Bin A
+independent,delay,8,17,16880000000,warning,Bin confirmation overdue
+independent,delay,8,17,16935000000,resolved,Late confirmation · Bin A
+independent,delay,8,21,20880000000,warning,Bin confirmation overdue
+independent,delay,8,21,20935000000,resolved,Late confirmation · Bin A
+independent,delay,8,25,24880000000,warning,Bin confirmation overdue
+independent,delay,8,25,24935000000,resolved,Late confirmation · Bin A
+independent,delay,8,29,28880000000,warning,Bin confirmation overdue
+independent,delay,8,29,28935000000,resolved,Late confirmation · Bin A
+independent,delay,8,33,32880000000,warning,Bin confirmation overdue
+independent,delay,8,33,32935000000,resolved,Late confirmation · Bin A
+independent,delay,8,37,36880000000,warning,Bin confirmation overdue
+independent,delay,8,37,36935000000,resolved,Late confirmation · Bin A
+independent,delay,8,41,40880000000,warning,Bin confirmation overdue
+independent,delay,8,41,40935000000,resolved,Late confirmation · Bin A
+independent,delay,8,45,44880000000,warning,Bin confirmation overdue
+independent,delay,8,45,44935000000,resolved,Late confirmation · Bin A
+independent,delay,8,49,48880000000,warning,Bin confirmation overdue
+independent,delay,8,49,48935000000,resolved,Late confirmation · Bin A
+independent,delay,8,53,52880000000,warning,Bin confirmation overdue
+independent,delay,8,53,52935000000,resolved,Late confirmation · Bin A
+independent,delay,8,57,56880000000,warning,Bin confirmation overdue
+independent,delay,8,57,56935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,1,880000000,warning,Bin confirmation overdue
+fixed,delay,8,1,935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,5,4880000000,warning,Bin confirmation overdue
+fixed,delay,8,5,4935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,9,8880000000,warning,Bin confirmation overdue
+fixed,delay,8,9,8935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,13,12880000000,warning,Bin confirmation overdue
+fixed,delay,8,13,12935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,17,16880000000,warning,Bin confirmation overdue
+fixed,delay,8,17,16935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,21,20880000000,warning,Bin confirmation overdue
+fixed,delay,8,21,20935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,25,24880000000,warning,Bin confirmation overdue
+fixed,delay,8,25,24935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,29,28880000000,warning,Bin confirmation overdue
+fixed,delay,8,29,28935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,33,32880000000,warning,Bin confirmation overdue
+fixed,delay,8,33,32935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,37,36880000000,warning,Bin confirmation overdue
+fixed,delay,8,37,36935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,41,40880000000,warning,Bin confirmation overdue
+fixed,delay,8,41,40935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,45,44880000000,warning,Bin confirmation overdue
+fixed,delay,8,45,44935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,49,48880000000,warning,Bin confirmation overdue
+fixed,delay,8,49,48935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,53,52880000000,warning,Bin confirmation overdue
+fixed,delay,8,53,52935000000,resolved,Late confirmation · Bin A
+fixed,delay,8,57,56880000000,warning,Bin confirmation overdue
+fixed,delay,8,57,56935000000,resolved,Late confirmation · Bin A
+reference,conflict,7,1,830000000,destination,"Reported B, observed A"
+reference,conflict,7,5,4830000000,destination,"Reported B, observed A"
+reference,conflict,7,9,8830000000,destination,"Reported B, observed A"
+reference,conflict,7,13,12830000000,destination,"Reported B, observed A"
+reference,conflict,7,17,16830000000,destination,"Reported B, observed A"
+reference,conflict,7,21,20830000000,destination,"Reported B, observed A"
+reference,conflict,7,25,24830000000,destination,"Reported B, observed A"
+reference,conflict,7,29,28830000000,destination,"Reported B, observed A"
+reference,conflict,7,33,32830000000,destination,"Reported B, observed A"
+reference,conflict,7,37,36830000000,destination,"Reported B, observed A"
+reference,conflict,7,41,40830000000,destination,"Reported B, observed A"
+reference,conflict,7,45,44830000000,destination,"Reported B, observed A"
+reference,conflict,7,49,48830000000,destination,"Reported B, observed A"
+reference,conflict,7,53,52830000000,destination,"Reported B, observed A"
+reference,conflict,7,57,56830000000,destination,"Reported B, observed A"
+correlated,conflict,7,1,830000000,destination,"Reported B, observed A"
+correlated,conflict,7,5,4830000000,destination,"Reported B, observed A"
+correlated,conflict,7,9,8830000000,destination,"Reported B, observed A"
+correlated,conflict,7,13,12830000000,destination,"Reported B, observed A"
+correlated,conflict,7,17,16830000000,destination,"Reported B, observed A"
+correlated,conflict,7,21,20830000000,destination,"Reported B, observed A"
+correlated,conflict,7,25,24830000000,destination,"Reported B, observed A"
+correlated,conflict,7,29,28830000000,destination,"Reported B, observed A"
+correlated,conflict,7,33,32830000000,destination,"Reported B, observed A"
+correlated,conflict,7,37,36830000000,destination,"Reported B, observed A"
+correlated,conflict,7,41,40830000000,destination,"Reported B, observed A"
+correlated,conflict,7,45,44830000000,destination,"Reported B, observed A"
+correlated,conflict,7,49,48830000000,destination,"Reported B, observed A"
+correlated,conflict,7,53,52830000000,destination,"Reported B, observed A"
+correlated,conflict,7,57,56830000000,destination,"Reported B, observed A"
+recorded,conflict,7,1,830000000,destination,"Reported B, observed A"
+recorded,conflict,7,5,4830000000,destination,"Reported B, observed A"
+recorded,conflict,7,9,8830000000,destination,"Reported B, observed A"
+recorded,conflict,7,13,12830000000,destination,"Reported B, observed A"
+recorded,conflict,7,17,16830000000,destination,"Reported B, observed A"
+recorded,conflict,7,21,20830000000,destination,"Reported B, observed A"
+recorded,conflict,7,25,24830000000,destination,"Reported B, observed A"
+recorded,conflict,7,29,28830000000,destination,"Reported B, observed A"
+recorded,conflict,7,33,32830000000,destination,"Reported B, observed A"
+recorded,conflict,7,37,36830000000,destination,"Reported B, observed A"
+recorded,conflict,7,41,40830000000,destination,"Reported B, observed A"
+recorded,conflict,7,45,44830000000,destination,"Reported B, observed A"
+recorded,conflict,7,49,48830000000,destination,"Reported B, observed A"
+recorded,conflict,7,53,52830000000,destination,"Reported B, observed A"
+recorded,conflict,7,57,56830000000,destination,"Reported B, observed A"
+independent,conflict,7,1,830000000,destination,"Reported B, observed A"
+independent,conflict,7,5,4830000000,destination,"Reported B, observed A"
+independent,conflict,7,9,8830000000,destination,"Reported B, observed A"
+independent,conflict,7,13,12830000000,destination,"Reported B, observed A"
+independent,conflict,7,17,16830000000,destination,"Reported B, observed A"
+independent,conflict,7,21,20830000000,destination,"Reported B, observed A"
+independent,conflict,7,25,24830000000,destination,"Reported B, observed A"
+independent,conflict,7,29,28830000000,destination,"Reported B, observed A"
+independent,conflict,7,33,32830000000,destination,"Reported B, observed A"
+independent,conflict,7,37,36830000000,destination,"Reported B, observed A"
+independent,conflict,7,41,40830000000,destination,"Reported B, observed A"
+independent,conflict,7,45,44830000000,destination,"Reported B, observed A"
+independent,conflict,7,49,48830000000,destination,"Reported B, observed A"
+independent,conflict,7,53,52830000000,destination,"Reported B, observed A"
+independent,conflict,7,57,56830000000,destination,"Reported B, observed A"
+fixed,conflict,7,1,830000000,destination,"Reported B, observed A"
+fixed,conflict,7,5,4830000000,destination,"Reported B, observed A"
+fixed,conflict,7,9,8830000000,destination,"Reported B, observed A"
+fixed,conflict,7,13,12830000000,destination,"Reported B, observed A"
+fixed,conflict,7,17,16830000000,destination,"Reported B, observed A"
+fixed,conflict,7,21,20830000000,destination,"Reported B, observed A"
+fixed,conflict,7,25,24830000000,destination,"Reported B, observed A"
+fixed,conflict,7,29,28830000000,destination,"Reported B, observed A"
+fixed,conflict,7,33,32830000000,destination,"Reported B, observed A"
+fixed,conflict,7,37,36830000000,destination,"Reported B, observed A"
+fixed,conflict,7,41,40830000000,destination,"Reported B, observed A"
+fixed,conflict,7,45,44830000000,destination,"Reported B, observed A"
+fixed,conflict,7,49,48830000000,destination,"Reported B, observed A"
+fixed,conflict,7,53,52830000000,destination,"Reported B, observed A"
+fixed,conflict,7,57,56830000000,destination,"Reported B, observed A"
+reference,delay,7,1,880000000,warning,Bin confirmation overdue
+reference,delay,7,1,935000000,resolved,Late confirmation · Bin A
+reference,delay,7,5,4880000000,warning,Bin confirmation overdue
+reference,delay,7,5,4935000000,resolved,Late confirmation · Bin A
+reference,delay,7,9,8880000000,warning,Bin confirmation overdue
+reference,delay,7,9,8935000000,resolved,Late confirmation · Bin A
+reference,delay,7,13,12880000000,warning,Bin confirmation overdue
+reference,delay,7,13,12935000000,resolved,Late confirmation · Bin A
+reference,delay,7,17,16880000000,warning,Bin confirmation overdue
+reference,delay,7,17,16935000000,resolved,Late confirmation · Bin A
+reference,delay,7,21,20880000000,warning,Bin confirmation overdue
+reference,delay,7,21,20935000000,resolved,Late confirmation · Bin A
+reference,delay,7,25,24880000000,warning,Bin confirmation overdue
+reference,delay,7,25,24935000000,resolved,Late confirmation · Bin A
+reference,delay,7,29,28880000000,warning,Bin confirmation overdue
+reference,delay,7,29,28935000000,resolved,Late confirmation · Bin A
+reference,delay,7,33,32880000000,warning,Bin confirmation overdue
+reference,delay,7,33,32935000000,resolved,Late confirmation · Bin A
+reference,delay,7,37,36880000000,warning,Bin confirmation overdue
+reference,delay,7,37,36935000000,resolved,Late confirmation · Bin A
+reference,delay,7,41,40880000000,warning,Bin confirmation overdue
+reference,delay,7,41,40935000000,resolved,Late confirmation · Bin A
+reference,delay,7,45,44880000000,warning,Bin confirmation overdue
+reference,delay,7,45,44935000000,resolved,Late confirmation · Bin A
+reference,delay,7,49,48880000000,warning,Bin confirmation overdue
+reference,delay,7,49,48935000000,resolved,Late confirmation · Bin A
+reference,delay,7,53,52880000000,warning,Bin confirmation overdue
+reference,delay,7,53,52935000000,resolved,Late confirmation · Bin A
+reference,delay,7,57,56880000000,warning,Bin confirmation overdue
+reference,delay,7,57,56935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,1,880000000,warning,Bin confirmation overdue
+correlated,delay,7,1,935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,5,4880000000,warning,Bin confirmation overdue
+correlated,delay,7,5,4935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,9,8880000000,warning,Bin confirmation overdue
+correlated,delay,7,9,8935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,13,12880000000,warning,Bin confirmation overdue
+correlated,delay,7,13,12935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,17,16880000000,warning,Bin confirmation overdue
+correlated,delay,7,17,16935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,21,20880000000,warning,Bin confirmation overdue
+correlated,delay,7,21,20935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,25,24880000000,warning,Bin confirmation overdue
+correlated,delay,7,25,24935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,29,28880000000,warning,Bin confirmation overdue
+correlated,delay,7,29,28935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,33,32880000000,warning,Bin confirmation overdue
+correlated,delay,7,33,32935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,37,36880000000,warning,Bin confirmation overdue
+correlated,delay,7,37,36935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,41,40880000000,warning,Bin confirmation overdue
+correlated,delay,7,41,40935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,45,44880000000,warning,Bin confirmation overdue
+correlated,delay,7,45,44935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,49,48880000000,warning,Bin confirmation overdue
+correlated,delay,7,49,48935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,53,52880000000,warning,Bin confirmation overdue
+correlated,delay,7,53,52935000000,resolved,Late confirmation · Bin A
+correlated,delay,7,57,56880000000,warning,Bin confirmation overdue
+correlated,delay,7,57,56935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,1,880000000,warning,Bin confirmation overdue
+recorded,delay,7,1,935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,5,4880000000,warning,Bin confirmation overdue
+recorded,delay,7,5,4935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,9,8880000000,warning,Bin confirmation overdue
+recorded,delay,7,9,8935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,13,12880000000,warning,Bin confirmation overdue
+recorded,delay,7,13,12935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,17,16880000000,warning,Bin confirmation overdue
+recorded,delay,7,17,16935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,21,20880000000,warning,Bin confirmation overdue
+recorded,delay,7,21,20935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,25,24880000000,warning,Bin confirmation overdue
+recorded,delay,7,25,24935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,29,28880000000,warning,Bin confirmation overdue
+recorded,delay,7,29,28935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,33,32880000000,warning,Bin confirmation overdue
+recorded,delay,7,33,32935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,37,36880000000,warning,Bin confirmation overdue
+recorded,delay,7,37,36935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,41,40880000000,warning,Bin confirmation overdue
+recorded,delay,7,41,40935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,45,44880000000,warning,Bin confirmation overdue
+recorded,delay,7,45,44935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,49,48880000000,warning,Bin confirmation overdue
+recorded,delay,7,49,48935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,53,52880000000,warning,Bin confirmation overdue
+recorded,delay,7,53,52935000000,resolved,Late confirmation · Bin A
+recorded,delay,7,57,56880000000,warning,Bin confirmation overdue
+recorded,delay,7,57,56935000000,resolved,Late confirmation · Bin A
+independent,delay,7,1,880000000,warning,Bin confirmation overdue
+independent,delay,7,1,935000000,resolved,Late confirmation · Bin A
+independent,delay,7,5,4880000000,warning,Bin confirmation overdue
+independent,delay,7,5,4935000000,resolved,Late confirmation · Bin A
+independent,delay,7,9,8880000000,warning,Bin confirmation overdue
+independent,delay,7,9,8935000000,resolved,Late confirmation · Bin A
+independent,delay,7,13,12880000000,warning,Bin confirmation overdue
+independent,delay,7,13,12935000000,resolved,Late confirmation · Bin A
+independent,delay,7,17,16880000000,warning,Bin confirmation overdue
+independent,delay,7,17,16935000000,resolved,Late confirmation · Bin A
+independent,delay,7,21,20880000000,warning,Bin confirmation overdue
+independent,delay,7,21,20935000000,resolved,Late confirmation · Bin A
+independent,delay,7,25,24880000000,warning,Bin confirmation overdue
+independent,delay,7,25,24935000000,resolved,Late confirmation · Bin A
+independent,delay,7,29,28880000000,warning,Bin confirmation overdue
+independent,delay,7,29,28935000000,resolved,Late confirmation · Bin A
+independent,delay,7,33,32880000000,warning,Bin confirmation overdue
+independent,delay,7,33,32935000000,resolved,Late confirmation · Bin A
+independent,delay,7,37,36880000000,warning,Bin confirmation overdue
+independent,delay,7,37,36935000000,resolved,Late confirmation · Bin A
+independent,delay,7,41,40880000000,warning,Bin confirmation overdue
+independent,delay,7,41,40935000000,resolved,Late confirmation · Bin A
+independent,delay,7,45,44880000000,warning,Bin confirmation overdue
+independent,delay,7,45,44935000000,resolved,Late confirmation · Bin A
+independent,delay,7,49,48880000000,warning,Bin confirmation overdue
+independent,delay,7,49,48935000000,resolved,Late confirmation · Bin A
+independent,delay,7,53,52880000000,warning,Bin confirmation overdue
+independent,delay,7,53,52935000000,resolved,Late confirmation · Bin A
+independent,delay,7,57,56880000000,warning,Bin confirmation overdue
+independent,delay,7,57,56935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,1,880000000,warning,Bin confirmation overdue
+fixed,delay,7,1,935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,5,4880000000,warning,Bin confirmation overdue
+fixed,delay,7,5,4935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,9,8880000000,warning,Bin confirmation overdue
+fixed,delay,7,9,8935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,13,12880000000,warning,Bin confirmation overdue
+fixed,delay,7,13,12935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,17,16880000000,warning,Bin confirmation overdue
+fixed,delay,7,17,16935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,21,20880000000,warning,Bin confirmation overdue
+fixed,delay,7,21,20935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,25,24880000000,warning,Bin confirmation overdue
+fixed,delay,7,25,24935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,29,28880000000,warning,Bin confirmation overdue
+fixed,delay,7,29,28935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,33,32880000000,warning,Bin confirmation overdue
+fixed,delay,7,33,32935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,37,36880000000,warning,Bin confirmation overdue
+fixed,delay,7,37,36935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,41,40880000000,warning,Bin confirmation overdue
+fixed,delay,7,41,40935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,45,44880000000,warning,Bin confirmation overdue
+fixed,delay,7,45,44935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,49,48880000000,warning,Bin confirmation overdue
+fixed,delay,7,49,48935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,53,52880000000,warning,Bin confirmation overdue
+fixed,delay,7,53,52935000000,resolved,Late confirmation · Bin A
+fixed,delay,7,57,56880000000,warning,Bin confirmation overdue
+fixed,delay,7,57,56935000000,resolved,Late confirmation · Bin A
+reference,conflict,6,1,830000000,destination,"Reported B, observed A"
+reference,conflict,6,5,4830000000,destination,"Reported B, observed A"
+reference,conflict,6,9,8830000000,destination,"Reported B, observed A"
+reference,conflict,6,13,12830000000,destination,"Reported B, observed A"
+reference,conflict,6,17,16830000000,destination,"Reported B, observed A"
+reference,conflict,6,21,20830000000,destination,"Reported B, observed A"
+reference,conflict,6,25,24830000000,destination,"Reported B, observed A"
+reference,conflict,6,29,28830000000,destination,"Reported B, observed A"
+reference,conflict,6,33,32830000000,destination,"Reported B, observed A"
+reference,conflict,6,37,36830000000,destination,"Reported B, observed A"
+reference,conflict,6,41,40830000000,destination,"Reported B, observed A"
+reference,conflict,6,45,44830000000,destination,"Reported B, observed A"
+reference,conflict,6,49,48830000000,destination,"Reported B, observed A"
+reference,conflict,6,53,52830000000,destination,"Reported B, observed A"
+reference,conflict,6,57,56830000000,destination,"Reported B, observed A"
+correlated,conflict,6,1,830000000,destination,"Reported B, observed A"
+correlated,conflict,6,5,4830000000,destination,"Reported B, observed A"
+correlated,conflict,6,9,8830000000,destination,"Reported B, observed A"
+correlated,conflict,6,13,12830000000,destination,"Reported B, observed A"
+correlated,conflict,6,17,16830000000,destination,"Reported B, observed A"
+correlated,conflict,6,21,20830000000,destination,"Reported B, observed A"
+correlated,conflict,6,25,24830000000,destination,"Reported B, observed A"
+correlated,conflict,6,29,28830000000,destination,"Reported B, observed A"
+correlated,conflict,6,33,32830000000,destination,"Reported B, observed A"
+correlated,conflict,6,37,36830000000,destination,"Reported B, observed A"
+correlated,conflict,6,41,40830000000,destination,"Reported B, observed A"
+correlated,conflict,6,45,44830000000,destination,"Reported B, observed A"
+correlated,conflict,6,49,48830000000,destination,"Reported B, observed A"
+correlated,conflict,6,53,52830000000,destination,"Reported B, observed A"
+correlated,conflict,6,57,56830000000,destination,"Reported B, observed A"
+recorded,conflict,6,1,830000000,destination,"Reported B, observed A"
+recorded,conflict,6,5,4830000000,destination,"Reported B, observed A"
+recorded,conflict,6,9,8830000000,destination,"Reported B, observed A"
+recorded,conflict,6,13,12830000000,destination,"Reported B, observed A"
+recorded,conflict,6,17,16830000000,destination,"Reported B, observed A"
+recorded,conflict,6,21,20830000000,destination,"Reported B, observed A"
+recorded,conflict,6,25,24830000000,destination,"Reported B, observed A"
+recorded,conflict,6,29,28830000000,destination,"Reported B, observed A"
+recorded,conflict,6,33,32830000000,destination,"Reported B, observed A"
+recorded,conflict,6,37,36830000000,destination,"Reported B, observed A"
+recorded,conflict,6,41,40830000000,destination,"Reported B, observed A"
+recorded,conflict,6,45,44830000000,destination,"Reported B, observed A"
+recorded,conflict,6,49,48830000000,destination,"Reported B, observed A"
+recorded,conflict,6,53,52830000000,destination,"Reported B, observed A"
+recorded,conflict,6,57,56830000000,destination,"Reported B, observed A"
+independent,conflict,6,1,830000000,destination,"Reported B, observed A"
+independent,conflict,6,5,4830000000,destination,"Reported B, observed A"
+independent,conflict,6,9,8830000000,destination,"Reported B, observed A"
+independent,conflict,6,13,12830000000,destination,"Reported B, observed A"
+independent,conflict,6,17,16830000000,destination,"Reported B, observed A"
+independent,conflict,6,21,20830000000,destination,"Reported B, observed A"
+independent,conflict,6,25,24830000000,destination,"Reported B, observed A"
+independent,conflict,6,29,28830000000,destination,"Reported B, observed A"
+independent,conflict,6,33,32830000000,destination,"Reported B, observed A"
+independent,conflict,6,37,36830000000,destination,"Reported B, observed A"
+independent,conflict,6,41,40830000000,destination,"Reported B, observed A"
+independent,conflict,6,45,44830000000,destination,"Reported B, observed A"
+independent,conflict,6,49,48830000000,destination,"Reported B, observed A"
+independent,conflict,6,53,52830000000,destination,"Reported B, observed A"
+independent,conflict,6,57,56830000000,destination,"Reported B, observed A"
+fixed,conflict,6,1,830000000,destination,"Reported B, observed A"
+fixed,conflict,6,5,4830000000,destination,"Reported B, observed A"
+fixed,conflict,6,9,8830000000,destination,"Reported B, observed A"
+fixed,conflict,6,13,12830000000,destination,"Reported B, observed A"
+fixed,conflict,6,17,16830000000,destination,"Reported B, observed A"
+fixed,conflict,6,21,20830000000,destination,"Reported B, observed A"
+fixed,conflict,6,25,24830000000,destination,"Reported B, observed A"
+fixed,conflict,6,29,28830000000,destination,"Reported B, observed A"
+fixed,conflict,6,33,32830000000,destination,"Reported B, observed A"
+fixed,conflict,6,37,36830000000,destination,"Reported B, observed A"
+fixed,conflict,6,41,40830000000,destination,"Reported B, observed A"
+fixed,conflict,6,45,44830000000,destination,"Reported B, observed A"
+fixed,conflict,6,49,48830000000,destination,"Reported B, observed A"
+fixed,conflict,6,53,52830000000,destination,"Reported B, observed A"
+fixed,conflict,6,57,56830000000,destination,"Reported B, observed A"
+reference,delay,6,1,880000000,warning,Bin confirmation overdue
+reference,delay,6,1,935000000,resolved,Late confirmation · Bin A
+reference,delay,6,5,4880000000,warning,Bin confirmation overdue
+reference,delay,6,5,4935000000,resolved,Late confirmation · Bin A
+reference,delay,6,9,8880000000,warning,Bin confirmation overdue
+reference,delay,6,9,8935000000,resolved,Late confirmation · Bin A
+reference,delay,6,13,12880000000,warning,Bin confirmation overdue
+reference,delay,6,13,12935000000,resolved,Late confirmation · Bin A
+reference,delay,6,17,16880000000,warning,Bin confirmation overdue
+reference,delay,6,17,16935000000,resolved,Late confirmation · Bin A
+reference,delay,6,21,20880000000,warning,Bin confirmation overdue
+reference,delay,6,21,20935000000,resolved,Late confirmation · Bin A
+reference,delay,6,25,24880000000,warning,Bin confirmation overdue
+reference,delay,6,25,24935000000,resolved,Late confirmation · Bin A
+reference,delay,6,29,28880000000,warning,Bin confirmation overdue
+reference,delay,6,29,28935000000,resolved,Late confirmation · Bin A
+reference,delay,6,33,32880000000,warning,Bin confirmation overdue
+reference,delay,6,33,32935000000,resolved,Late confirmation · Bin A
+reference,delay,6,37,36880000000,warning,Bin confirmation overdue
+reference,delay,6,37,36935000000,resolved,Late confirmation · Bin A
+reference,delay,6,41,40880000000,warning,Bin confirmation overdue
+reference,delay,6,41,40935000000,resolved,Late confirmation · Bin A
+reference,delay,6,45,44880000000,warning,Bin confirmation overdue
+reference,delay,6,45,44935000000,resolved,Late confirmation · Bin A
+reference,delay,6,49,48880000000,warning,Bin confirmation overdue
+reference,delay,6,49,48935000000,resolved,Late confirmation · Bin A
+reference,delay,6,53,52880000000,warning,Bin confirmation overdue
+reference,delay,6,53,52935000000,resolved,Late confirmation · Bin A
+reference,delay,6,57,56880000000,warning,Bin confirmation overdue
+reference,delay,6,57,56935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,1,880000000,warning,Bin confirmation overdue
+correlated,delay,6,1,935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,5,4880000000,warning,Bin confirmation overdue
+correlated,delay,6,5,4935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,9,8880000000,warning,Bin confirmation overdue
+correlated,delay,6,9,8935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,13,12880000000,warning,Bin confirmation overdue
+correlated,delay,6,13,12935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,17,16880000000,warning,Bin confirmation overdue
+correlated,delay,6,17,16935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,21,20880000000,warning,Bin confirmation overdue
+correlated,delay,6,21,20935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,25,24880000000,warning,Bin confirmation overdue
+correlated,delay,6,25,24935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,29,28880000000,warning,Bin confirmation overdue
+correlated,delay,6,29,28935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,33,32880000000,warning,Bin confirmation overdue
+correlated,delay,6,33,32935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,37,36880000000,warning,Bin confirmation overdue
+correlated,delay,6,37,36935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,41,40880000000,warning,Bin confirmation overdue
+correlated,delay,6,41,40935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,45,44880000000,warning,Bin confirmation overdue
+correlated,delay,6,45,44935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,49,48880000000,warning,Bin confirmation overdue
+correlated,delay,6,49,48935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,53,52880000000,warning,Bin confirmation overdue
+correlated,delay,6,53,52935000000,resolved,Late confirmation · Bin A
+correlated,delay,6,57,56880000000,warning,Bin confirmation overdue
+correlated,delay,6,57,56935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,1,880000000,warning,Bin confirmation overdue
+recorded,delay,6,1,935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,5,4880000000,warning,Bin confirmation overdue
+recorded,delay,6,5,4935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,9,8880000000,warning,Bin confirmation overdue
+recorded,delay,6,9,8935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,13,12880000000,warning,Bin confirmation overdue
+recorded,delay,6,13,12935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,17,16880000000,warning,Bin confirmation overdue
+recorded,delay,6,17,16935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,21,20880000000,warning,Bin confirmation overdue
+recorded,delay,6,21,20935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,25,24880000000,warning,Bin confirmation overdue
+recorded,delay,6,25,24935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,29,28880000000,warning,Bin confirmation overdue
+recorded,delay,6,29,28935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,33,32880000000,warning,Bin confirmation overdue
+recorded,delay,6,33,32935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,37,36880000000,warning,Bin confirmation overdue
+recorded,delay,6,37,36935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,41,40880000000,warning,Bin confirmation overdue
+recorded,delay,6,41,40935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,45,44880000000,warning,Bin confirmation overdue
+recorded,delay,6,45,44935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,49,48880000000,warning,Bin confirmation overdue
+recorded,delay,6,49,48935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,53,52880000000,warning,Bin confirmation overdue
+recorded,delay,6,53,52935000000,resolved,Late confirmation · Bin A
+recorded,delay,6,57,56880000000,warning,Bin confirmation overdue
+recorded,delay,6,57,56935000000,resolved,Late confirmation · Bin A
+independent,delay,6,1,880000000,warning,Bin confirmation overdue
+independent,delay,6,1,935000000,resolved,Late confirmation · Bin A
+independent,delay,6,5,4880000000,warning,Bin confirmation overdue
+independent,delay,6,5,4935000000,resolved,Late confirmation · Bin A
+independent,delay,6,9,8880000000,warning,Bin confirmation overdue
+independent,delay,6,9,8935000000,resolved,Late confirmation · Bin A
+independent,delay,6,13,12880000000,warning,Bin confirmation overdue
+independent,delay,6,13,12935000000,resolved,Late confirmation · Bin A
+independent,delay,6,17,16880000000,warning,Bin confirmation overdue
+independent,delay,6,17,16935000000,resolved,Late confirmation · Bin A
+independent,delay,6,21,20880000000,warning,Bin confirmation overdue
+independent,delay,6,21,20935000000,resolved,Late confirmation · Bin A
+independent,delay,6,25,24880000000,warning,Bin confirmation overdue
+independent,delay,6,25,24935000000,resolved,Late confirmation · Bin A
+independent,delay,6,29,28880000000,warning,Bin confirmation overdue
+independent,delay,6,29,28935000000,resolved,Late confirmation · Bin A
+independent,delay,6,33,32880000000,warning,Bin confirmation overdue
+independent,delay,6,33,32935000000,resolved,Late confirmation · Bin A
+independent,delay,6,37,36880000000,warning,Bin confirmation overdue
+independent,delay,6,37,36935000000,resolved,Late confirmation · Bin A
+independent,delay,6,41,40880000000,warning,Bin confirmation overdue
+independent,delay,6,41,40935000000,resolved,Late confirmation · Bin A
+independent,delay,6,45,44880000000,warning,Bin confirmation overdue
+independent,delay,6,45,44935000000,resolved,Late confirmation · Bin A
+independent,delay,6,49,48880000000,warning,Bin confirmation overdue
+independent,delay,6,49,48935000000,resolved,Late confirmation · Bin A
+independent,delay,6,53,52880000000,warning,Bin confirmation overdue
+independent,delay,6,53,52935000000,resolved,Late confirmation · Bin A
+independent,delay,6,57,56880000000,warning,Bin confirmation overdue
+independent,delay,6,57,56935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,1,880000000,warning,Bin confirmation overdue
+fixed,delay,6,1,935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,5,4880000000,warning,Bin confirmation overdue
+fixed,delay,6,5,4935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,9,8880000000,warning,Bin confirmation overdue
+fixed,delay,6,9,8935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,13,12880000000,warning,Bin confirmation overdue
+fixed,delay,6,13,12935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,17,16880000000,warning,Bin confirmation overdue
+fixed,delay,6,17,16935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,21,20880000000,warning,Bin confirmation overdue
+fixed,delay,6,21,20935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,25,24880000000,warning,Bin confirmation overdue
+fixed,delay,6,25,24935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,29,28880000000,warning,Bin confirmation overdue
+fixed,delay,6,29,28935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,33,32880000000,warning,Bin confirmation overdue
+fixed,delay,6,33,32935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,37,36880000000,warning,Bin confirmation overdue
+fixed,delay,6,37,36935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,41,40880000000,warning,Bin confirmation overdue
+fixed,delay,6,41,40935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,45,44880000000,warning,Bin confirmation overdue
+fixed,delay,6,45,44935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,49,48880000000,warning,Bin confirmation overdue
+fixed,delay,6,49,48935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,53,52880000000,warning,Bin confirmation overdue
+fixed,delay,6,53,52935000000,resolved,Late confirmation · Bin A
+fixed,delay,6,57,56880000000,warning,Bin confirmation overdue
+fixed,delay,6,57,56935000000,resolved,Late confirmation · Bin A
+reference,conflict,5,1,830000000,destination,"Reported B, observed A"
+reference,conflict,5,5,4830000000,destination,"Reported B, observed A"
+reference,conflict,5,9,8830000000,destination,"Reported B, observed A"
+reference,conflict,5,13,12830000000,destination,"Reported B, observed A"
+reference,conflict,5,17,16830000000,destination,"Reported B, observed A"
+reference,conflict,5,21,20830000000,destination,"Reported B, observed A"
+reference,conflict,5,25,24830000000,destination,"Reported B, observed A"
+reference,conflict,5,29,28830000000,destination,"Reported B, observed A"
+reference,conflict,5,33,32830000000,destination,"Reported B, observed A"
+reference,conflict,5,37,36830000000,destination,"Reported B, observed A"
+reference,conflict,5,41,40830000000,destination,"Reported B, observed A"
+reference,conflict,5,45,44830000000,destination,"Reported B, observed A"
+reference,conflict,5,49,48830000000,destination,"Reported B, observed A"
+reference,conflict,5,53,52830000000,destination,"Reported B, observed A"
+reference,conflict,5,57,56830000000,destination,"Reported B, observed A"
+correlated,conflict,5,1,830000000,destination,"Reported B, observed A"
+correlated,conflict,5,5,4830000000,destination,"Reported B, observed A"
+correlated,conflict,5,9,8830000000,destination,"Reported B, observed A"
+correlated,conflict,5,13,12830000000,destination,"Reported B, observed A"
+correlated,conflict,5,17,16830000000,destination,"Reported B, observed A"
+correlated,conflict,5,21,20830000000,destination,"Reported B, observed A"
+correlated,conflict,5,25,24830000000,destination,"Reported B, observed A"
+correlated,conflict,5,29,28830000000,destination,"Reported B, observed A"
+correlated,conflict,5,33,32830000000,destination,"Reported B, observed A"
+correlated,conflict,5,37,36830000000,destination,"Reported B, observed A"
+correlated,conflict,5,41,40830000000,destination,"Reported B, observed A"
+correlated,conflict,5,45,44830000000,destination,"Reported B, observed A"
+correlated,conflict,5,49,48830000000,destination,"Reported B, observed A"
+correlated,conflict,5,53,52830000000,destination,"Reported B, observed A"
+correlated,conflict,5,57,56830000000,destination,"Reported B, observed A"
+recorded,conflict,5,1,830000000,destination,"Reported B, observed A"
+recorded,conflict,5,5,4830000000,destination,"Reported B, observed A"
+recorded,conflict,5,9,8830000000,destination,"Reported B, observed A"
+recorded,conflict,5,13,12830000000,destination,"Reported B, observed A"
+recorded,conflict,5,17,16830000000,destination,"Reported B, observed A"
+recorded,conflict,5,21,20830000000,destination,"Reported B, observed A"
+recorded,conflict,5,25,24830000000,destination,"Reported B, observed A"
+recorded,conflict,5,29,28830000000,destination,"Reported B, observed A"
+recorded,conflict,5,33,32830000000,destination,"Reported B, observed A"
+recorded,conflict,5,37,36830000000,destination,"Reported B, observed A"
+recorded,conflict,5,41,40830000000,destination,"Reported B, observed A"
+recorded,conflict,5,45,44830000000,destination,"Reported B, observed A"
+recorded,conflict,5,49,48830000000,destination,"Reported B, observed A"
+recorded,conflict,5,53,52830000000,destination,"Reported B, observed A"
+recorded,conflict,5,57,56830000000,destination,"Reported B, observed A"
+independent,conflict,5,1,830000000,destination,"Reported B, observed A"
+independent,conflict,5,5,4830000000,destination,"Reported B, observed A"
+independent,conflict,5,9,8830000000,destination,"Reported B, observed A"
+independent,conflict,5,13,12830000000,destination,"Reported B, observed A"
+independent,conflict,5,17,16830000000,destination,"Reported B, observed A"
+independent,conflict,5,21,20830000000,destination,"Reported B, observed A"
+independent,conflict,5,25,24830000000,destination,"Reported B, observed A"
+independent,conflict,5,29,28830000000,destination,"Reported B, observed A"
+independent,conflict,5,33,32830000000,destination,"Reported B, observed A"
+independent,conflict,5,37,36830000000,destination,"Reported B, observed A"
+independent,conflict,5,41,40830000000,destination,"Reported B, observed A"
+independent,conflict,5,45,44830000000,destination,"Reported B, observed A"
+independent,conflict,5,49,48830000000,destination,"Reported B, observed A"
+independent,conflict,5,53,52830000000,destination,"Reported B, observed A"
+independent,conflict,5,57,56830000000,destination,"Reported B, observed A"
+fixed,conflict,5,1,830000000,destination,"Reported B, observed A"
+fixed,conflict,5,5,4830000000,destination,"Reported B, observed A"
+fixed,conflict,5,9,8830000000,destination,"Reported B, observed A"
+fixed,conflict,5,13,12830000000,destination,"Reported B, observed A"
+fixed,conflict,5,17,16830000000,destination,"Reported B, observed A"
+fixed,conflict,5,21,20830000000,destination,"Reported B, observed A"
+fixed,conflict,5,25,24830000000,destination,"Reported B, observed A"
+fixed,conflict,5,29,28830000000,destination,"Reported B, observed A"
+fixed,conflict,5,33,32830000000,destination,"Reported B, observed A"
+fixed,conflict,5,37,36830000000,destination,"Reported B, observed A"
+fixed,conflict,5,41,40830000000,destination,"Reported B, observed A"
+fixed,conflict,5,45,44830000000,destination,"Reported B, observed A"
+fixed,conflict,5,49,48830000000,destination,"Reported B, observed A"
+fixed,conflict,5,53,52830000000,destination,"Reported B, observed A"
+fixed,conflict,5,57,56830000000,destination,"Reported B, observed A"
+reference,delay,5,1,880000000,warning,Bin confirmation overdue
+reference,delay,5,1,935000000,resolved,Late confirmation · Bin A
+reference,delay,5,5,4880000000,warning,Bin confirmation overdue
+reference,delay,5,5,4935000000,resolved,Late confirmation · Bin A
+reference,delay,5,9,8880000000,warning,Bin confirmation overdue
+reference,delay,5,9,8935000000,resolved,Late confirmation · Bin A
+reference,delay,5,13,12880000000,warning,Bin confirmation overdue
+reference,delay,5,13,12935000000,resolved,Late confirmation · Bin A
+reference,delay,5,17,16880000000,warning,Bin confirmation overdue
+reference,delay,5,17,16935000000,resolved,Late confirmation · Bin A
+reference,delay,5,21,20880000000,warning,Bin confirmation overdue
+reference,delay,5,21,20935000000,resolved,Late confirmation · Bin A
+reference,delay,5,25,24880000000,warning,Bin confirmation overdue
+reference,delay,5,25,24935000000,resolved,Late confirmation · Bin A
+reference,delay,5,29,28880000000,warning,Bin confirmation overdue
+reference,delay,5,29,28935000000,resolved,Late confirmation · Bin A
+reference,delay,5,33,32880000000,warning,Bin confirmation overdue
+reference,delay,5,33,32935000000,resolved,Late confirmation · Bin A
+reference,delay,5,37,36880000000,warning,Bin confirmation overdue
+reference,delay,5,37,36935000000,resolved,Late confirmation · Bin A
+reference,delay,5,41,40880000000,warning,Bin confirmation overdue
+reference,delay,5,41,40935000000,resolved,Late confirmation · Bin A
+reference,delay,5,45,44880000000,warning,Bin confirmation overdue
+reference,delay,5,45,44935000000,resolved,Late confirmation · Bin A
+reference,delay,5,49,48880000000,warning,Bin confirmation overdue
+reference,delay,5,49,48935000000,resolved,Late confirmation · Bin A
+reference,delay,5,53,52880000000,warning,Bin confirmation overdue
+reference,delay,5,53,52935000000,resolved,Late confirmation · Bin A
+reference,delay,5,57,56880000000,warning,Bin confirmation overdue
+reference,delay,5,57,56935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,1,880000000,warning,Bin confirmation overdue
+correlated,delay,5,1,935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,5,4880000000,warning,Bin confirmation overdue
+correlated,delay,5,5,4935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,9,8880000000,warning,Bin confirmation overdue
+correlated,delay,5,9,8935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,13,12880000000,warning,Bin confirmation overdue
+correlated,delay,5,13,12935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,17,16880000000,warning,Bin confirmation overdue
+correlated,delay,5,17,16935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,21,20880000000,warning,Bin confirmation overdue
+correlated,delay,5,21,20935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,25,24880000000,warning,Bin confirmation overdue
+correlated,delay,5,25,24935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,29,28880000000,warning,Bin confirmation overdue
+correlated,delay,5,29,28935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,33,32880000000,warning,Bin confirmation overdue
+correlated,delay,5,33,32935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,37,36880000000,warning,Bin confirmation overdue
+correlated,delay,5,37,36935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,41,40880000000,warning,Bin confirmation overdue
+correlated,delay,5,41,40935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,45,44880000000,warning,Bin confirmation overdue
+correlated,delay,5,45,44935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,49,48880000000,warning,Bin confirmation overdue
+correlated,delay,5,49,48935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,53,52880000000,warning,Bin confirmation overdue
+correlated,delay,5,53,52935000000,resolved,Late confirmation · Bin A
+correlated,delay,5,57,56880000000,warning,Bin confirmation overdue
+correlated,delay,5,57,56935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,1,880000000,warning,Bin confirmation overdue
+recorded,delay,5,1,935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,5,4880000000,warning,Bin confirmation overdue
+recorded,delay,5,5,4935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,9,8880000000,warning,Bin confirmation overdue
+recorded,delay,5,9,8935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,13,12880000000,warning,Bin confirmation overdue
+recorded,delay,5,13,12935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,17,16880000000,warning,Bin confirmation overdue
+recorded,delay,5,17,16935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,21,20880000000,warning,Bin confirmation overdue
+recorded,delay,5,21,20935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,25,24880000000,warning,Bin confirmation overdue
+recorded,delay,5,25,24935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,29,28880000000,warning,Bin confirmation overdue
+recorded,delay,5,29,28935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,33,32880000000,warning,Bin confirmation overdue
+recorded,delay,5,33,32935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,37,36880000000,warning,Bin confirmation overdue
+recorded,delay,5,37,36935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,41,40880000000,warning,Bin confirmation overdue
+recorded,delay,5,41,40935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,45,44880000000,warning,Bin confirmation overdue
+recorded,delay,5,45,44935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,49,48880000000,warning,Bin confirmation overdue
+recorded,delay,5,49,48935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,53,52880000000,warning,Bin confirmation overdue
+recorded,delay,5,53,52935000000,resolved,Late confirmation · Bin A
+recorded,delay,5,57,56880000000,warning,Bin confirmation overdue
+recorded,delay,5,57,56935000000,resolved,Late confirmation · Bin A
+independent,delay,5,1,880000000,warning,Bin confirmation overdue
+independent,delay,5,1,935000000,resolved,Late confirmation · Bin A
+independent,delay,5,5,4880000000,warning,Bin confirmation overdue
+independent,delay,5,5,4935000000,resolved,Late confirmation · Bin A
+independent,delay,5,9,8880000000,warning,Bin confirmation overdue
+independent,delay,5,9,8935000000,resolved,Late confirmation · Bin A
+independent,delay,5,13,12880000000,warning,Bin confirmation overdue
+independent,delay,5,13,12935000000,resolved,Late confirmation · Bin A
+independent,delay,5,17,16880000000,warning,Bin confirmation overdue
+independent,delay,5,17,16935000000,resolved,Late confirmation · Bin A
+independent,delay,5,21,20880000000,warning,Bin confirmation overdue
+independent,delay,5,21,20935000000,resolved,Late confirmation · Bin A
+independent,delay,5,25,24880000000,warning,Bin confirmation overdue
+independent,delay,5,25,24935000000,resolved,Late confirmation · Bin A
+independent,delay,5,29,28880000000,warning,Bin confirmation overdue
+independent,delay,5,29,28935000000,resolved,Late confirmation · Bin A
+independent,delay,5,33,32880000000,warning,Bin confirmation overdue
+independent,delay,5,33,32935000000,resolved,Late confirmation · Bin A
+independent,delay,5,37,36880000000,warning,Bin confirmation overdue
+independent,delay,5,37,36935000000,resolved,Late confirmation · Bin A
+independent,delay,5,41,40880000000,warning,Bin confirmation overdue
+independent,delay,5,41,40935000000,resolved,Late confirmation · Bin A
+independent,delay,5,45,44880000000,warning,Bin confirmation overdue
+independent,delay,5,45,44935000000,resolved,Late confirmation · Bin A
+independent,delay,5,49,48880000000,warning,Bin confirmation overdue
+independent,delay,5,49,48935000000,resolved,Late confirmation · Bin A
+independent,delay,5,53,52880000000,warning,Bin confirmation overdue
+independent,delay,5,53,52935000000,resolved,Late confirmation · Bin A
+independent,delay,5,57,56880000000,warning,Bin confirmation overdue
+independent,delay,5,57,56935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,1,880000000,warning,Bin confirmation overdue
+fixed,delay,5,1,935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,5,4880000000,warning,Bin confirmation overdue
+fixed,delay,5,5,4935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,9,8880000000,warning,Bin confirmation overdue
+fixed,delay,5,9,8935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,13,12880000000,warning,Bin confirmation overdue
+fixed,delay,5,13,12935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,17,16880000000,warning,Bin confirmation overdue
+fixed,delay,5,17,16935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,21,20880000000,warning,Bin confirmation overdue
+fixed,delay,5,21,20935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,25,24880000000,warning,Bin confirmation overdue
+fixed,delay,5,25,24935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,29,28880000000,warning,Bin confirmation overdue
+fixed,delay,5,29,28935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,33,32880000000,warning,Bin confirmation overdue
+fixed,delay,5,33,32935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,37,36880000000,warning,Bin confirmation overdue
+fixed,delay,5,37,36935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,41,40880000000,warning,Bin confirmation overdue
+fixed,delay,5,41,40935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,45,44880000000,warning,Bin confirmation overdue
+fixed,delay,5,45,44935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,49,48880000000,warning,Bin confirmation overdue
+fixed,delay,5,49,48935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,53,52880000000,warning,Bin confirmation overdue
+fixed,delay,5,53,52935000000,resolved,Late confirmation · Bin A
+fixed,delay,5,57,56880000000,warning,Bin confirmation overdue
+fixed,delay,5,57,56935000000,resolved,Late confirmation · Bin A
+reference,conflict,4,1,830000000,destination,"Reported B, observed A"
+reference,conflict,4,5,4830000000,destination,"Reported B, observed A"
+reference,conflict,4,9,8830000000,destination,"Reported B, observed A"
+reference,conflict,4,13,12830000000,destination,"Reported B, observed A"
+reference,conflict,4,17,16830000000,destination,"Reported B, observed A"
+reference,conflict,4,21,20830000000,destination,"Reported B, observed A"
+reference,conflict,4,25,24830000000,destination,"Reported B, observed A"
+reference,conflict,4,29,28830000000,destination,"Reported B, observed A"
+reference,conflict,4,33,32830000000,destination,"Reported B, observed A"
+reference,conflict,4,37,36830000000,destination,"Reported B, observed A"
+reference,conflict,4,41,40830000000,destination,"Reported B, observed A"
+reference,conflict,4,45,44830000000,destination,"Reported B, observed A"
+reference,conflict,4,49,48830000000,destination,"Reported B, observed A"
+reference,conflict,4,53,52830000000,destination,"Reported B, observed A"
+reference,conflict,4,57,56830000000,destination,"Reported B, observed A"
+correlated,conflict,4,1,830000000,destination,"Reported B, observed A"
+correlated,conflict,4,5,4830000000,destination,"Reported B, observed A"
+correlated,conflict,4,9,8830000000,destination,"Reported B, observed A"
+correlated,conflict,4,13,12830000000,destination,"Reported B, observed A"
+correlated,conflict,4,17,16830000000,destination,"Reported B, observed A"
+correlated,conflict,4,21,20830000000,destination,"Reported B, observed A"
+correlated,conflict,4,25,24830000000,destination,"Reported B, observed A"
+correlated,conflict,4,29,28830000000,destination,"Reported B, observed A"
+correlated,conflict,4,33,32830000000,destination,"Reported B, observed A"
+correlated,conflict,4,37,36830000000,destination,"Reported B, observed A"
+correlated,conflict,4,41,40830000000,destination,"Reported B, observed A"
+correlated,conflict,4,45,44830000000,destination,"Reported B, observed A"
+correlated,conflict,4,49,48830000000,destination,"Reported B, observed A"
+correlated,conflict,4,53,52830000000,destination,"Reported B, observed A"
+correlated,conflict,4,57,56830000000,destination,"Reported B, observed A"
+recorded,conflict,4,1,830000000,destination,"Reported B, observed A"
+recorded,conflict,4,5,4830000000,destination,"Reported B, observed A"
+recorded,conflict,4,9,8830000000,destination,"Reported B, observed A"
+recorded,conflict,4,13,12830000000,destination,"Reported B, observed A"
+recorded,conflict,4,17,16830000000,destination,"Reported B, observed A"
+recorded,conflict,4,21,20830000000,destination,"Reported B, observed A"
+recorded,conflict,4,25,24830000000,destination,"Reported B, observed A"
+recorded,conflict,4,29,28830000000,destination,"Reported B, observed A"
+recorded,conflict,4,33,32830000000,destination,"Reported B, observed A"
+recorded,conflict,4,37,36830000000,destination,"Reported B, observed A"
+recorded,conflict,4,41,40830000000,destination,"Reported B, observed A"
+recorded,conflict,4,45,44830000000,destination,"Reported B, observed A"
+recorded,conflict,4,49,48830000000,destination,"Reported B, observed A"
+recorded,conflict,4,53,52830000000,destination,"Reported B, observed A"
+recorded,conflict,4,57,56830000000,destination,"Reported B, observed A"
+independent,conflict,4,1,830000000,destination,"Reported B, observed A"
+independent,conflict,4,5,4830000000,destination,"Reported B, observed A"
+independent,conflict,4,9,8830000000,destination,"Reported B, observed A"
+independent,conflict,4,13,12830000000,destination,"Reported B, observed A"
+independent,conflict,4,17,16830000000,destination,"Reported B, observed A"
+independent,conflict,4,21,20830000000,destination,"Reported B, observed A"
+independent,conflict,4,25,24830000000,destination,"Reported B, observed A"
+independent,conflict,4,29,28830000000,destination,"Reported B, observed A"
+independent,conflict,4,33,32830000000,destination,"Reported B, observed A"
+independent,conflict,4,37,36830000000,destination,"Reported B, observed A"
+independent,conflict,4,41,40830000000,destination,"Reported B, observed A"
+independent,conflict,4,45,44830000000,destination,"Reported B, observed A"
+independent,conflict,4,49,48830000000,destination,"Reported B, observed A"
+independent,conflict,4,53,52830000000,destination,"Reported B, observed A"
+independent,conflict,4,57,56830000000,destination,"Reported B, observed A"
+fixed,conflict,4,1,830000000,destination,"Reported B, observed A"
+fixed,conflict,4,5,4830000000,destination,"Reported B, observed A"
+fixed,conflict,4,9,8830000000,destination,"Reported B, observed A"
+fixed,conflict,4,13,12830000000,destination,"Reported B, observed A"
+fixed,conflict,4,17,16830000000,destination,"Reported B, observed A"
+fixed,conflict,4,21,20830000000,destination,"Reported B, observed A"
+fixed,conflict,4,25,24830000000,destination,"Reported B, observed A"
+fixed,conflict,4,29,28830000000,destination,"Reported B, observed A"
+fixed,conflict,4,33,32830000000,destination,"Reported B, observed A"
+fixed,conflict,4,37,36830000000,destination,"Reported B, observed A"
+fixed,conflict,4,41,40830000000,destination,"Reported B, observed A"
+fixed,conflict,4,45,44830000000,destination,"Reported B, observed A"
+fixed,conflict,4,49,48830000000,destination,"Reported B, observed A"
+fixed,conflict,4,53,52830000000,destination,"Reported B, observed A"
+fixed,conflict,4,57,56830000000,destination,"Reported B, observed A"
+reference,delay,4,1,880000000,warning,Bin confirmation overdue
+reference,delay,4,1,935000000,resolved,Late confirmation · Bin A
+reference,delay,4,5,4880000000,warning,Bin confirmation overdue
+reference,delay,4,5,4935000000,resolved,Late confirmation · Bin A
+reference,delay,4,9,8880000000,warning,Bin confirmation overdue
+reference,delay,4,9,8935000000,resolved,Late confirmation · Bin A
+reference,delay,4,13,12880000000,warning,Bin confirmation overdue
+reference,delay,4,13,12935000000,resolved,Late confirmation · Bin A
+reference,delay,4,17,16880000000,warning,Bin confirmation overdue
+reference,delay,4,17,16935000000,resolved,Late confirmation · Bin A
+reference,delay,4,21,20880000000,warning,Bin confirmation overdue
+reference,delay,4,21,20935000000,resolved,Late confirmation · Bin A
+reference,delay,4,25,24880000000,warning,Bin confirmation overdue
+reference,delay,4,25,24935000000,resolved,Late confirmation · Bin A
+reference,delay,4,29,28880000000,warning,Bin confirmation overdue
+reference,delay,4,29,28935000000,resolved,Late confirmation · Bin A
+reference,delay,4,33,32880000000,warning,Bin confirmation overdue
+reference,delay,4,33,32935000000,resolved,Late confirmation · Bin A
+reference,delay,4,37,36880000000,warning,Bin confirmation overdue
+reference,delay,4,37,36935000000,resolved,Late confirmation · Bin A
+reference,delay,4,41,40880000000,warning,Bin confirmation overdue
+reference,delay,4,41,40935000000,resolved,Late confirmation · Bin A
+reference,delay,4,45,44880000000,warning,Bin confirmation overdue
+reference,delay,4,45,44935000000,resolved,Late confirmation · Bin A
+reference,delay,4,49,48880000000,warning,Bin confirmation overdue
+reference,delay,4,49,48935000000,resolved,Late confirmation · Bin A
+reference,delay,4,53,52880000000,warning,Bin confirmation overdue
+reference,delay,4,53,52935000000,resolved,Late confirmation · Bin A
+reference,delay,4,57,56880000000,warning,Bin confirmation overdue
+reference,delay,4,57,56935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,1,880000000,warning,Bin confirmation overdue
+correlated,delay,4,1,935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,5,4880000000,warning,Bin confirmation overdue
+correlated,delay,4,5,4935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,9,8880000000,warning,Bin confirmation overdue
+correlated,delay,4,9,8935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,13,12880000000,warning,Bin confirmation overdue
+correlated,delay,4,13,12935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,17,16880000000,warning,Bin confirmation overdue
+correlated,delay,4,17,16935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,21,20880000000,warning,Bin confirmation overdue
+correlated,delay,4,21,20935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,25,24880000000,warning,Bin confirmation overdue
+correlated,delay,4,25,24935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,29,28880000000,warning,Bin confirmation overdue
+correlated,delay,4,29,28935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,33,32880000000,warning,Bin confirmation overdue
+correlated,delay,4,33,32935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,37,36880000000,warning,Bin confirmation overdue
+correlated,delay,4,37,36935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,41,40880000000,warning,Bin confirmation overdue
+correlated,delay,4,41,40935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,45,44880000000,warning,Bin confirmation overdue
+correlated,delay,4,45,44935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,49,48880000000,warning,Bin confirmation overdue
+correlated,delay,4,49,48935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,53,52880000000,warning,Bin confirmation overdue
+correlated,delay,4,53,52935000000,resolved,Late confirmation · Bin A
+correlated,delay,4,57,56880000000,warning,Bin confirmation overdue
+correlated,delay,4,57,56935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,1,880000000,warning,Bin confirmation overdue
+recorded,delay,4,1,935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,5,4880000000,warning,Bin confirmation overdue
+recorded,delay,4,5,4935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,9,8880000000,warning,Bin confirmation overdue
+recorded,delay,4,9,8935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,13,12880000000,warning,Bin confirmation overdue
+recorded,delay,4,13,12935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,17,16880000000,warning,Bin confirmation overdue
+recorded,delay,4,17,16935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,21,20880000000,warning,Bin confirmation overdue
+recorded,delay,4,21,20935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,25,24880000000,warning,Bin confirmation overdue
+recorded,delay,4,25,24935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,29,28880000000,warning,Bin confirmation overdue
+recorded,delay,4,29,28935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,33,32880000000,warning,Bin confirmation overdue
+recorded,delay,4,33,32935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,37,36880000000,warning,Bin confirmation overdue
+recorded,delay,4,37,36935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,41,40880000000,warning,Bin confirmation overdue
+recorded,delay,4,41,40935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,45,44880000000,warning,Bin confirmation overdue
+recorded,delay,4,45,44935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,49,48880000000,warning,Bin confirmation overdue
+recorded,delay,4,49,48935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,53,52880000000,warning,Bin confirmation overdue
+recorded,delay,4,53,52935000000,resolved,Late confirmation · Bin A
+recorded,delay,4,57,56880000000,warning,Bin confirmation overdue
+recorded,delay,4,57,56935000000,resolved,Late confirmation · Bin A
+independent,delay,4,1,880000000,warning,Bin confirmation overdue
+independent,delay,4,1,935000000,resolved,Late confirmation · Bin A
+independent,delay,4,5,4880000000,warning,Bin confirmation overdue
+independent,delay,4,5,4935000000,resolved,Late confirmation · Bin A
+independent,delay,4,9,8880000000,warning,Bin confirmation overdue
+independent,delay,4,9,8935000000,resolved,Late confirmation · Bin A
+independent,delay,4,13,12880000000,warning,Bin confirmation overdue
+independent,delay,4,13,12935000000,resolved,Late confirmation · Bin A
+independent,delay,4,17,16880000000,warning,Bin confirmation overdue
+independent,delay,4,17,16935000000,resolved,Late confirmation · Bin A
+independent,delay,4,21,20880000000,warning,Bin confirmation overdue
+independent,delay,4,21,20935000000,resolved,Late confirmation · Bin A
+independent,delay,4,25,24880000000,warning,Bin confirmation overdue
+independent,delay,4,25,24935000000,resolved,Late confirmation · Bin A
+independent,delay,4,29,28880000000,warning,Bin confirmation overdue
+independent,delay,4,29,28935000000,resolved,Late confirmation · Bin A
+independent,delay,4,33,32880000000,warning,Bin confirmation overdue
+independent,delay,4,33,32935000000,resolved,Late confirmation · Bin A
+independent,delay,4,37,36880000000,warning,Bin confirmation overdue
+independent,delay,4,37,36935000000,resolved,Late confirmation · Bin A
+independent,delay,4,41,40880000000,warning,Bin confirmation overdue
+independent,delay,4,41,40935000000,resolved,Late confirmation · Bin A
+independent,delay,4,45,44880000000,warning,Bin confirmation overdue
+independent,delay,4,45,44935000000,resolved,Late confirmation · Bin A
+independent,delay,4,49,48880000000,warning,Bin confirmation overdue
+independent,delay,4,49,48935000000,resolved,Late confirmation · Bin A
+independent,delay,4,53,52880000000,warning,Bin confirmation overdue
+independent,delay,4,53,52935000000,resolved,Late confirmation · Bin A
+independent,delay,4,57,56880000000,warning,Bin confirmation overdue
+independent,delay,4,57,56935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,1,880000000,warning,Bin confirmation overdue
+fixed,delay,4,1,935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,5,4880000000,warning,Bin confirmation overdue
+fixed,delay,4,5,4935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,9,8880000000,warning,Bin confirmation overdue
+fixed,delay,4,9,8935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,13,12880000000,warning,Bin confirmation overdue
+fixed,delay,4,13,12935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,17,16880000000,warning,Bin confirmation overdue
+fixed,delay,4,17,16935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,21,20880000000,warning,Bin confirmation overdue
+fixed,delay,4,21,20935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,25,24880000000,warning,Bin confirmation overdue
+fixed,delay,4,25,24935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,29,28880000000,warning,Bin confirmation overdue
+fixed,delay,4,29,28935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,33,32880000000,warning,Bin confirmation overdue
+fixed,delay,4,33,32935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,37,36880000000,warning,Bin confirmation overdue
+fixed,delay,4,37,36935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,41,40880000000,warning,Bin confirmation overdue
+fixed,delay,4,41,40935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,45,44880000000,warning,Bin confirmation overdue
+fixed,delay,4,45,44935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,49,48880000000,warning,Bin confirmation overdue
+fixed,delay,4,49,48935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,53,52880000000,warning,Bin confirmation overdue
+fixed,delay,4,53,52935000000,resolved,Late confirmation · Bin A
+fixed,delay,4,57,56880000000,warning,Bin confirmation overdue
+fixed,delay,4,57,56935000000,resolved,Late confirmation · Bin A
+reference,conflict,3,1,830000000,destination,"Reported B, observed A"
+reference,conflict,3,5,4830000000,destination,"Reported B, observed A"
+reference,conflict,3,9,8830000000,destination,"Reported B, observed A"
+reference,conflict,3,13,12830000000,destination,"Reported B, observed A"
+reference,conflict,3,17,16830000000,destination,"Reported B, observed A"
+reference,conflict,3,21,20830000000,destination,"Reported B, observed A"
+reference,conflict,3,25,24830000000,destination,"Reported B, observed A"
+reference,conflict,3,29,28830000000,destination,"Reported B, observed A"
+reference,conflict,3,33,32830000000,destination,"Reported B, observed A"
+reference,conflict,3,37,36830000000,destination,"Reported B, observed A"
+reference,conflict,3,41,40830000000,destination,"Reported B, observed A"
+reference,conflict,3,45,44830000000,destination,"Reported B, observed A"
+reference,conflict,3,49,48830000000,destination,"Reported B, observed A"
+reference,conflict,3,53,52830000000,destination,"Reported B, observed A"
+reference,conflict,3,57,56830000000,destination,"Reported B, observed A"
+correlated,conflict,3,1,830000000,destination,"Reported B, observed A"
+correlated,conflict,3,5,4830000000,destination,"Reported B, observed A"
+correlated,conflict,3,9,8830000000,destination,"Reported B, observed A"
+correlated,conflict,3,13,12830000000,destination,"Reported B, observed A"
+correlated,conflict,3,17,16830000000,destination,"Reported B, observed A"
+correlated,conflict,3,21,20830000000,destination,"Reported B, observed A"
+correlated,conflict,3,25,24830000000,destination,"Reported B, observed A"
+correlated,conflict,3,29,28830000000,destination,"Reported B, observed A"
+correlated,conflict,3,33,32830000000,destination,"Reported B, observed A"
+correlated,conflict,3,37,36830000000,destination,"Reported B, observed A"
+correlated,conflict,3,41,40830000000,destination,"Reported B, observed A"
+correlated,conflict,3,45,44830000000,destination,"Reported B, observed A"
+correlated,conflict,3,49,48830000000,destination,"Reported B, observed A"
+correlated,conflict,3,53,52830000000,destination,"Reported B, observed A"
+correlated,conflict,3,57,56830000000,destination,"Reported B, observed A"
+recorded,conflict,3,1,830000000,destination,"Reported B, observed A"
+recorded,conflict,3,5,4830000000,destination,"Reported B, observed A"
+recorded,conflict,3,9,8830000000,destination,"Reported B, observed A"
+recorded,conflict,3,13,12830000000,destination,"Reported B, observed A"
+recorded,conflict,3,17,16830000000,destination,"Reported B, observed A"
+recorded,conflict,3,21,20830000000,destination,"Reported B, observed A"
+recorded,conflict,3,25,24830000000,destination,"Reported B, observed A"
+recorded,conflict,3,29,28830000000,destination,"Reported B, observed A"
+recorded,conflict,3,33,32830000000,destination,"Reported B, observed A"
+recorded,conflict,3,37,36830000000,destination,"Reported B, observed A"
+recorded,conflict,3,41,40830000000,destination,"Reported B, observed A"
+recorded,conflict,3,45,44830000000,destination,"Reported B, observed A"
+recorded,conflict,3,49,48830000000,destination,"Reported B, observed A"
+recorded,conflict,3,53,52830000000,destination,"Reported B, observed A"
+recorded,conflict,3,57,56830000000,destination,"Reported B, observed A"
+independent,conflict,3,1,830000000,destination,"Reported B, observed A"
+independent,conflict,3,5,4830000000,destination,"Reported B, observed A"
+independent,conflict,3,9,8830000000,destination,"Reported B, observed A"
+independent,conflict,3,13,12830000000,destination,"Reported B, observed A"
+independent,conflict,3,17,16830000000,destination,"Reported B, observed A"
+independent,conflict,3,21,20830000000,destination,"Reported B, observed A"
+independent,conflict,3,25,24830000000,destination,"Reported B, observed A"
+independent,conflict,3,29,28830000000,destination,"Reported B, observed A"
+independent,conflict,3,33,32830000000,destination,"Reported B, observed A"
+independent,conflict,3,37,36830000000,destination,"Reported B, observed A"
+independent,conflict,3,41,40830000000,destination,"Reported B, observed A"
+independent,conflict,3,45,44830000000,destination,"Reported B, observed A"
+independent,conflict,3,49,48830000000,destination,"Reported B, observed A"
+independent,conflict,3,53,52830000000,destination,"Reported B, observed A"
+independent,conflict,3,57,56830000000,destination,"Reported B, observed A"
+fixed,conflict,3,1,830000000,destination,"Reported B, observed A"
+fixed,conflict,3,5,4830000000,destination,"Reported B, observed A"
+fixed,conflict,3,9,8830000000,destination,"Reported B, observed A"
+fixed,conflict,3,13,12830000000,destination,"Reported B, observed A"
+fixed,conflict,3,17,16830000000,destination,"Reported B, observed A"
+fixed,conflict,3,21,20830000000,destination,"Reported B, observed A"
+fixed,conflict,3,25,24830000000,destination,"Reported B, observed A"
+fixed,conflict,3,29,28830000000,destination,"Reported B, observed A"
+fixed,conflict,3,33,32830000000,destination,"Reported B, observed A"
+fixed,conflict,3,37,36830000000,destination,"Reported B, observed A"
+fixed,conflict,3,41,40830000000,destination,"Reported B, observed A"
+fixed,conflict,3,45,44830000000,destination,"Reported B, observed A"
+fixed,conflict,3,49,48830000000,destination,"Reported B, observed A"
+fixed,conflict,3,53,52830000000,destination,"Reported B, observed A"
+fixed,conflict,3,57,56830000000,destination,"Reported B, observed A"
+reference,delay,3,1,880000000,warning,Bin confirmation overdue
+reference,delay,3,1,935000000,resolved,Late confirmation · Bin A
+reference,delay,3,5,4880000000,warning,Bin confirmation overdue
+reference,delay,3,5,4935000000,resolved,Late confirmation · Bin A
+reference,delay,3,9,8880000000,warning,Bin confirmation overdue
+reference,delay,3,9,8935000000,resolved,Late confirmation · Bin A
+reference,delay,3,13,12880000000,warning,Bin confirmation overdue
+reference,delay,3,13,12935000000,resolved,Late confirmation · Bin A
+reference,delay,3,17,16880000000,warning,Bin confirmation overdue
+reference,delay,3,17,16935000000,resolved,Late confirmation · Bin A
+reference,delay,3,21,20880000000,warning,Bin confirmation overdue
+reference,delay,3,21,20935000000,resolved,Late confirmation · Bin A
+reference,delay,3,25,24880000000,warning,Bin confirmation overdue
+reference,delay,3,25,24935000000,resolved,Late confirmation · Bin A
+reference,delay,3,29,28880000000,warning,Bin confirmation overdue
+reference,delay,3,29,28935000000,resolved,Late confirmation · Bin A
+reference,delay,3,33,32880000000,warning,Bin confirmation overdue
+reference,delay,3,33,32935000000,resolved,Late confirmation · Bin A
+reference,delay,3,37,36880000000,warning,Bin confirmation overdue
+reference,delay,3,37,36935000000,resolved,Late confirmation · Bin A
+reference,delay,3,41,40880000000,warning,Bin confirmation overdue
+reference,delay,3,41,40935000000,resolved,Late confirmation · Bin A
+reference,delay,3,45,44880000000,warning,Bin confirmation overdue
+reference,delay,3,45,44935000000,resolved,Late confirmation · Bin A
+reference,delay,3,49,48880000000,warning,Bin confirmation overdue
+reference,delay,3,49,48935000000,resolved,Late confirmation · Bin A
+reference,delay,3,53,52880000000,warning,Bin confirmation overdue
+reference,delay,3,53,52935000000,resolved,Late confirmation · Bin A
+reference,delay,3,57,56880000000,warning,Bin confirmation overdue
+reference,delay,3,57,56935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,1,880000000,warning,Bin confirmation overdue
+correlated,delay,3,1,935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,5,4880000000,warning,Bin confirmation overdue
+correlated,delay,3,5,4935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,9,8880000000,warning,Bin confirmation overdue
+correlated,delay,3,9,8935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,13,12880000000,warning,Bin confirmation overdue
+correlated,delay,3,13,12935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,17,16880000000,warning,Bin confirmation overdue
+correlated,delay,3,17,16935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,21,20880000000,warning,Bin confirmation overdue
+correlated,delay,3,21,20935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,25,24880000000,warning,Bin confirmation overdue
+correlated,delay,3,25,24935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,29,28880000000,warning,Bin confirmation overdue
+correlated,delay,3,29,28935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,33,32880000000,warning,Bin confirmation overdue
+correlated,delay,3,33,32935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,37,36880000000,warning,Bin confirmation overdue
+correlated,delay,3,37,36935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,41,40880000000,warning,Bin confirmation overdue
+correlated,delay,3,41,40935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,45,44880000000,warning,Bin confirmation overdue
+correlated,delay,3,45,44935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,49,48880000000,warning,Bin confirmation overdue
+correlated,delay,3,49,48935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,53,52880000000,warning,Bin confirmation overdue
+correlated,delay,3,53,52935000000,resolved,Late confirmation · Bin A
+correlated,delay,3,57,56880000000,warning,Bin confirmation overdue
+correlated,delay,3,57,56935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,1,880000000,warning,Bin confirmation overdue
+recorded,delay,3,1,935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,5,4880000000,warning,Bin confirmation overdue
+recorded,delay,3,5,4935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,9,8880000000,warning,Bin confirmation overdue
+recorded,delay,3,9,8935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,13,12880000000,warning,Bin confirmation overdue
+recorded,delay,3,13,12935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,17,16880000000,warning,Bin confirmation overdue
+recorded,delay,3,17,16935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,21,20880000000,warning,Bin confirmation overdue
+recorded,delay,3,21,20935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,25,24880000000,warning,Bin confirmation overdue
+recorded,delay,3,25,24935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,29,28880000000,warning,Bin confirmation overdue
+recorded,delay,3,29,28935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,33,32880000000,warning,Bin confirmation overdue
+recorded,delay,3,33,32935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,37,36880000000,warning,Bin confirmation overdue
+recorded,delay,3,37,36935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,41,40880000000,warning,Bin confirmation overdue
+recorded,delay,3,41,40935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,45,44880000000,warning,Bin confirmation overdue
+recorded,delay,3,45,44935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,49,48880000000,warning,Bin confirmation overdue
+recorded,delay,3,49,48935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,53,52880000000,warning,Bin confirmation overdue
+recorded,delay,3,53,52935000000,resolved,Late confirmation · Bin A
+recorded,delay,3,57,56880000000,warning,Bin confirmation overdue
+recorded,delay,3,57,56935000000,resolved,Late confirmation · Bin A
+independent,delay,3,1,880000000,warning,Bin confirmation overdue
+independent,delay,3,1,935000000,resolved,Late confirmation · Bin A
+independent,delay,3,5,4880000000,warning,Bin confirmation overdue
+independent,delay,3,5,4935000000,resolved,Late confirmation · Bin A
+independent,delay,3,9,8880000000,warning,Bin confirmation overdue
+independent,delay,3,9,8935000000,resolved,Late confirmation · Bin A
+independent,delay,3,13,12880000000,warning,Bin confirmation overdue
+independent,delay,3,13,12935000000,resolved,Late confirmation · Bin A
+independent,delay,3,17,16880000000,warning,Bin confirmation overdue
+independent,delay,3,17,16935000000,resolved,Late confirmation · Bin A
+independent,delay,3,21,20880000000,warning,Bin confirmation overdue
+independent,delay,3,21,20935000000,resolved,Late confirmation · Bin A
+independent,delay,3,25,24880000000,warning,Bin confirmation overdue
+independent,delay,3,25,24935000000,resolved,Late confirmation · Bin A
+independent,delay,3,29,28880000000,warning,Bin confirmation overdue
+independent,delay,3,29,28935000000,resolved,Late confirmation · Bin A
+independent,delay,3,33,32880000000,warning,Bin confirmation overdue
+independent,delay,3,33,32935000000,resolved,Late confirmation · Bin A
+independent,delay,3,37,36880000000,warning,Bin confirmation overdue
+independent,delay,3,37,36935000000,resolved,Late confirmation · Bin A
+independent,delay,3,41,40880000000,warning,Bin confirmation overdue
+independent,delay,3,41,40935000000,resolved,Late confirmation · Bin A
+independent,delay,3,45,44880000000,warning,Bin confirmation overdue
+independent,delay,3,45,44935000000,resolved,Late confirmation · Bin A
+independent,delay,3,49,48880000000,warning,Bin confirmation overdue
+independent,delay,3,49,48935000000,resolved,Late confirmation · Bin A
+independent,delay,3,53,52880000000,warning,Bin confirmation overdue
+independent,delay,3,53,52935000000,resolved,Late confirmation · Bin A
+independent,delay,3,57,56880000000,warning,Bin confirmation overdue
+independent,delay,3,57,56935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,1,880000000,warning,Bin confirmation overdue
+fixed,delay,3,1,935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,5,4880000000,warning,Bin confirmation overdue
+fixed,delay,3,5,4935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,9,8880000000,warning,Bin confirmation overdue
+fixed,delay,3,9,8935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,13,12880000000,warning,Bin confirmation overdue
+fixed,delay,3,13,12935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,17,16880000000,warning,Bin confirmation overdue
+fixed,delay,3,17,16935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,21,20880000000,warning,Bin confirmation overdue
+fixed,delay,3,21,20935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,25,24880000000,warning,Bin confirmation overdue
+fixed,delay,3,25,24935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,29,28880000000,warning,Bin confirmation overdue
+fixed,delay,3,29,28935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,33,32880000000,warning,Bin confirmation overdue
+fixed,delay,3,33,32935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,37,36880000000,warning,Bin confirmation overdue
+fixed,delay,3,37,36935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,41,40880000000,warning,Bin confirmation overdue
+fixed,delay,3,41,40935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,45,44880000000,warning,Bin confirmation overdue
+fixed,delay,3,45,44935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,49,48880000000,warning,Bin confirmation overdue
+fixed,delay,3,49,48935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,53,52880000000,warning,Bin confirmation overdue
+fixed,delay,3,53,52935000000,resolved,Late confirmation · Bin A
+fixed,delay,3,57,56880000000,warning,Bin confirmation overdue
+fixed,delay,3,57,56935000000,resolved,Late confirmation · Bin A
+reference,conflict,2,1,830000000,destination,"Reported B, observed A"
+reference,conflict,2,5,4830000000,destination,"Reported B, observed A"
+reference,conflict,2,9,8830000000,destination,"Reported B, observed A"
+reference,conflict,2,13,12830000000,destination,"Reported B, observed A"
+reference,conflict,2,17,16830000000,destination,"Reported B, observed A"
+reference,conflict,2,21,20830000000,destination,"Reported B, observed A"
+reference,conflict,2,25,24830000000,destination,"Reported B, observed A"
+reference,conflict,2,29,28830000000,destination,"Reported B, observed A"
+reference,conflict,2,33,32830000000,destination,"Reported B, observed A"
+reference,conflict,2,37,36830000000,destination,"Reported B, observed A"
+reference,conflict,2,41,40830000000,destination,"Reported B, observed A"
+reference,conflict,2,45,44830000000,destination,"Reported B, observed A"
+reference,conflict,2,49,48830000000,destination,"Reported B, observed A"
+reference,conflict,2,53,52830000000,destination,"Reported B, observed A"
+reference,conflict,2,57,56830000000,destination,"Reported B, observed A"
+correlated,conflict,2,1,830000000,destination,"Reported B, observed A"
+correlated,conflict,2,5,4830000000,destination,"Reported B, observed A"
+correlated,conflict,2,9,8830000000,destination,"Reported B, observed A"
+correlated,conflict,2,13,12830000000,destination,"Reported B, observed A"
+correlated,conflict,2,17,16830000000,destination,"Reported B, observed A"
+correlated,conflict,2,21,20830000000,destination,"Reported B, observed A"
+correlated,conflict,2,25,24830000000,destination,"Reported B, observed A"
+correlated,conflict,2,29,28830000000,destination,"Reported B, observed A"
+correlated,conflict,2,33,32830000000,destination,"Reported B, observed A"
+correlated,conflict,2,37,36830000000,destination,"Reported B, observed A"
+correlated,conflict,2,41,40830000000,destination,"Reported B, observed A"
+correlated,conflict,2,45,44830000000,destination,"Reported B, observed A"
+correlated,conflict,2,49,48830000000,destination,"Reported B, observed A"
+correlated,conflict,2,53,52830000000,destination,"Reported B, observed A"
+correlated,conflict,2,57,56830000000,destination,"Reported B, observed A"
+recorded,conflict,2,1,830000000,destination,"Reported B, observed A"
+recorded,conflict,2,5,4830000000,destination,"Reported B, observed A"
+recorded,conflict,2,9,8830000000,destination,"Reported B, observed A"
+recorded,conflict,2,13,12830000000,destination,"Reported B, observed A"
+recorded,conflict,2,17,16830000000,destination,"Reported B, observed A"
+recorded,conflict,2,21,20830000000,destination,"Reported B, observed A"
+recorded,conflict,2,25,24830000000,destination,"Reported B, observed A"
+recorded,conflict,2,29,28830000000,destination,"Reported B, observed A"
+recorded,conflict,2,33,32830000000,destination,"Reported B, observed A"
+recorded,conflict,2,37,36830000000,destination,"Reported B, observed A"
+recorded,conflict,2,41,40830000000,destination,"Reported B, observed A"
+recorded,conflict,2,45,44830000000,destination,"Reported B, observed A"
+recorded,conflict,2,49,48830000000,destination,"Reported B, observed A"
+recorded,conflict,2,53,52830000000,destination,"Reported B, observed A"
+recorded,conflict,2,57,56830000000,destination,"Reported B, observed A"
+independent,conflict,2,1,830000000,destination,"Reported B, observed A"
+independent,conflict,2,5,4830000000,destination,"Reported B, observed A"
+independent,conflict,2,9,8830000000,destination,"Reported B, observed A"
+independent,conflict,2,13,12830000000,destination,"Reported B, observed A"
+independent,conflict,2,17,16830000000,destination,"Reported B, observed A"
+independent,conflict,2,21,20830000000,destination,"Reported B, observed A"
+independent,conflict,2,25,24830000000,destination,"Reported B, observed A"
+independent,conflict,2,29,28830000000,destination,"Reported B, observed A"
+independent,conflict,2,33,32830000000,destination,"Reported B, observed A"
+independent,conflict,2,37,36830000000,destination,"Reported B, observed A"
+independent,conflict,2,41,40830000000,destination,"Reported B, observed A"
+independent,conflict,2,45,44830000000,destination,"Reported B, observed A"
+independent,conflict,2,49,48830000000,destination,"Reported B, observed A"
+independent,conflict,2,53,52830000000,destination,"Reported B, observed A"
+independent,conflict,2,57,56830000000,destination,"Reported B, observed A"
+fixed,conflict,2,1,830000000,destination,"Reported B, observed A"
+fixed,conflict,2,5,4830000000,destination,"Reported B, observed A"
+fixed,conflict,2,9,8830000000,destination,"Reported B, observed A"
+fixed,conflict,2,13,12830000000,destination,"Reported B, observed A"
+fixed,conflict,2,17,16830000000,destination,"Reported B, observed A"
+fixed,conflict,2,21,20830000000,destination,"Reported B, observed A"
+fixed,conflict,2,25,24830000000,destination,"Reported B, observed A"
+fixed,conflict,2,29,28830000000,destination,"Reported B, observed A"
+fixed,conflict,2,33,32830000000,destination,"Reported B, observed A"
+fixed,conflict,2,37,36830000000,destination,"Reported B, observed A"
+fixed,conflict,2,41,40830000000,destination,"Reported B, observed A"
+fixed,conflict,2,45,44830000000,destination,"Reported B, observed A"
+fixed,conflict,2,49,48830000000,destination,"Reported B, observed A"
+fixed,conflict,2,53,52830000000,destination,"Reported B, observed A"
+fixed,conflict,2,57,56830000000,destination,"Reported B, observed A"
+reference,delay,2,1,880000000,warning,Bin confirmation overdue
+reference,delay,2,1,935000000,resolved,Late confirmation · Bin A
+reference,delay,2,5,4880000000,warning,Bin confirmation overdue
+reference,delay,2,5,4935000000,resolved,Late confirmation · Bin A
+reference,delay,2,9,8880000000,warning,Bin confirmation overdue
+reference,delay,2,9,8935000000,resolved,Late confirmation · Bin A
+reference,delay,2,13,12880000000,warning,Bin confirmation overdue
+reference,delay,2,13,12935000000,resolved,Late confirmation · Bin A
+reference,delay,2,17,16880000000,warning,Bin confirmation overdue
+reference,delay,2,17,16935000000,resolved,Late confirmation · Bin A
+reference,delay,2,21,20880000000,warning,Bin confirmation overdue
+reference,delay,2,21,20935000000,resolved,Late confirmation · Bin A
+reference,delay,2,25,24880000000,warning,Bin confirmation overdue
+reference,delay,2,25,24935000000,resolved,Late confirmation · Bin A
+reference,delay,2,29,28880000000,warning,Bin confirmation overdue
+reference,delay,2,29,28935000000,resolved,Late confirmation · Bin A
+reference,delay,2,33,32880000000,warning,Bin confirmation overdue
+reference,delay,2,33,32935000000,resolved,Late confirmation · Bin A
+reference,delay,2,37,36880000000,warning,Bin confirmation overdue
+reference,delay,2,37,36935000000,resolved,Late confirmation · Bin A
+reference,delay,2,41,40880000000,warning,Bin confirmation overdue
+reference,delay,2,41,40935000000,resolved,Late confirmation · Bin A
+reference,delay,2,45,44880000000,warning,Bin confirmation overdue
+reference,delay,2,45,44935000000,resolved,Late confirmation · Bin A
+reference,delay,2,49,48880000000,warning,Bin confirmation overdue
+reference,delay,2,49,48935000000,resolved,Late confirmation · Bin A
+reference,delay,2,53,52880000000,warning,Bin confirmation overdue
+reference,delay,2,53,52935000000,resolved,Late confirmation · Bin A
+reference,delay,2,57,56880000000,warning,Bin confirmation overdue
+reference,delay,2,57,56935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,1,880000000,warning,Bin confirmation overdue
+correlated,delay,2,1,935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,5,4880000000,warning,Bin confirmation overdue
+correlated,delay,2,5,4935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,9,8880000000,warning,Bin confirmation overdue
+correlated,delay,2,9,8935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,13,12880000000,warning,Bin confirmation overdue
+correlated,delay,2,13,12935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,17,16880000000,warning,Bin confirmation overdue
+correlated,delay,2,17,16935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,21,20880000000,warning,Bin confirmation overdue
+correlated,delay,2,21,20935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,25,24880000000,warning,Bin confirmation overdue
+correlated,delay,2,25,24935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,29,28880000000,warning,Bin confirmation overdue
+correlated,delay,2,29,28935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,33,32880000000,warning,Bin confirmation overdue
+correlated,delay,2,33,32935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,37,36880000000,warning,Bin confirmation overdue
+correlated,delay,2,37,36935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,41,40880000000,warning,Bin confirmation overdue
+correlated,delay,2,41,40935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,45,44880000000,warning,Bin confirmation overdue
+correlated,delay,2,45,44935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,49,48880000000,warning,Bin confirmation overdue
+correlated,delay,2,49,48935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,53,52880000000,warning,Bin confirmation overdue
+correlated,delay,2,53,52935000000,resolved,Late confirmation · Bin A
+correlated,delay,2,57,56880000000,warning,Bin confirmation overdue
+correlated,delay,2,57,56935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,1,880000000,warning,Bin confirmation overdue
+recorded,delay,2,1,935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,5,4880000000,warning,Bin confirmation overdue
+recorded,delay,2,5,4935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,9,8880000000,warning,Bin confirmation overdue
+recorded,delay,2,9,8935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,13,12880000000,warning,Bin confirmation overdue
+recorded,delay,2,13,12935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,17,16880000000,warning,Bin confirmation overdue
+recorded,delay,2,17,16935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,21,20880000000,warning,Bin confirmation overdue
+recorded,delay,2,21,20935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,25,24880000000,warning,Bin confirmation overdue
+recorded,delay,2,25,24935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,29,28880000000,warning,Bin confirmation overdue
+recorded,delay,2,29,28935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,33,32880000000,warning,Bin confirmation overdue
+recorded,delay,2,33,32935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,37,36880000000,warning,Bin confirmation overdue
+recorded,delay,2,37,36935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,41,40880000000,warning,Bin confirmation overdue
+recorded,delay,2,41,40935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,45,44880000000,warning,Bin confirmation overdue
+recorded,delay,2,45,44935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,49,48880000000,warning,Bin confirmation overdue
+recorded,delay,2,49,48935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,53,52880000000,warning,Bin confirmation overdue
+recorded,delay,2,53,52935000000,resolved,Late confirmation · Bin A
+recorded,delay,2,57,56880000000,warning,Bin confirmation overdue
+recorded,delay,2,57,56935000000,resolved,Late confirmation · Bin A
+independent,delay,2,1,880000000,warning,Bin confirmation overdue
+independent,delay,2,1,935000000,resolved,Late confirmation · Bin A
+independent,delay,2,5,4880000000,warning,Bin confirmation overdue
+independent,delay,2,5,4935000000,resolved,Late confirmation · Bin A
+independent,delay,2,9,8880000000,warning,Bin confirmation overdue
+independent,delay,2,9,8935000000,resolved,Late confirmation · Bin A
+independent,delay,2,13,12880000000,warning,Bin confirmation overdue
+independent,delay,2,13,12935000000,resolved,Late confirmation · Bin A
+independent,delay,2,17,16880000000,warning,Bin confirmation overdue
+independent,delay,2,17,16935000000,resolved,Late confirmation · Bin A
+independent,delay,2,21,20880000000,warning,Bin confirmation overdue
+independent,delay,2,21,20935000000,resolved,Late confirmation · Bin A
+independent,delay,2,25,24880000000,warning,Bin confirmation overdue
+independent,delay,2,25,24935000000,resolved,Late confirmation · Bin A
+independent,delay,2,29,28880000000,warning,Bin confirmation overdue
+independent,delay,2,29,28935000000,resolved,Late confirmation · Bin A
+independent,delay,2,33,32880000000,warning,Bin confirmation overdue
+independent,delay,2,33,32935000000,resolved,Late confirmation · Bin A
+independent,delay,2,37,36880000000,warning,Bin confirmation overdue
+independent,delay,2,37,36935000000,resolved,Late confirmation · Bin A
+independent,delay,2,41,40880000000,warning,Bin confirmation overdue
+independent,delay,2,41,40935000000,resolved,Late confirmation · Bin A
+independent,delay,2,45,44880000000,warning,Bin confirmation overdue
+independent,delay,2,45,44935000000,resolved,Late confirmation · Bin A
+independent,delay,2,49,48880000000,warning,Bin confirmation overdue
+independent,delay,2,49,48935000000,resolved,Late confirmation · Bin A
+independent,delay,2,53,52880000000,warning,Bin confirmation overdue
+independent,delay,2,53,52935000000,resolved,Late confirmation · Bin A
+independent,delay,2,57,56880000000,warning,Bin confirmation overdue
+independent,delay,2,57,56935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,1,880000000,warning,Bin confirmation overdue
+fixed,delay,2,1,935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,5,4880000000,warning,Bin confirmation overdue
+fixed,delay,2,5,4935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,9,8880000000,warning,Bin confirmation overdue
+fixed,delay,2,9,8935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,13,12880000000,warning,Bin confirmation overdue
+fixed,delay,2,13,12935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,17,16880000000,warning,Bin confirmation overdue
+fixed,delay,2,17,16935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,21,20880000000,warning,Bin confirmation overdue
+fixed,delay,2,21,20935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,25,24880000000,warning,Bin confirmation overdue
+fixed,delay,2,25,24935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,29,28880000000,warning,Bin confirmation overdue
+fixed,delay,2,29,28935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,33,32880000000,warning,Bin confirmation overdue
+fixed,delay,2,33,32935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,37,36880000000,warning,Bin confirmation overdue
+fixed,delay,2,37,36935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,41,40880000000,warning,Bin confirmation overdue
+fixed,delay,2,41,40935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,45,44880000000,warning,Bin confirmation overdue
+fixed,delay,2,45,44935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,49,48880000000,warning,Bin confirmation overdue
+fixed,delay,2,49,48935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,53,52880000000,warning,Bin confirmation overdue
+fixed,delay,2,53,52935000000,resolved,Late confirmation · Bin A
+fixed,delay,2,57,56880000000,warning,Bin confirmation overdue
+fixed,delay,2,57,56935000000,resolved,Late confirmation · Bin A
+reference,conflict,1,1,830000000,destination,"Reported B, observed A"
+reference,conflict,1,5,4830000000,destination,"Reported B, observed A"
+reference,conflict,1,9,8830000000,destination,"Reported B, observed A"
+reference,conflict,1,13,12830000000,destination,"Reported B, observed A"
+reference,conflict,1,17,16830000000,destination,"Reported B, observed A"
+reference,conflict,1,21,20830000000,destination,"Reported B, observed A"
+reference,conflict,1,25,24830000000,destination,"Reported B, observed A"
+reference,conflict,1,29,28830000000,destination,"Reported B, observed A"
+reference,conflict,1,33,32830000000,destination,"Reported B, observed A"
+reference,conflict,1,37,36830000000,destination,"Reported B, observed A"
+reference,conflict,1,41,40830000000,destination,"Reported B, observed A"
+reference,conflict,1,45,44830000000,destination,"Reported B, observed A"
+reference,conflict,1,49,48830000000,destination,"Reported B, observed A"
+reference,conflict,1,53,52830000000,destination,"Reported B, observed A"
+reference,conflict,1,57,56830000000,destination,"Reported B, observed A"
+correlated,conflict,1,1,830000000,destination,"Reported B, observed A"
+correlated,conflict,1,5,4830000000,destination,"Reported B, observed A"
+correlated,conflict,1,9,8830000000,destination,"Reported B, observed A"
+correlated,conflict,1,13,12830000000,destination,"Reported B, observed A"
+correlated,conflict,1,17,16830000000,destination,"Reported B, observed A"
+correlated,conflict,1,21,20830000000,destination,"Reported B, observed A"
+correlated,conflict,1,25,24830000000,destination,"Reported B, observed A"
+correlated,conflict,1,29,28830000000,destination,"Reported B, observed A"
+correlated,conflict,1,33,32830000000,destination,"Reported B, observed A"
+correlated,conflict,1,37,36830000000,destination,"Reported B, observed A"
+correlated,conflict,1,41,40830000000,destination,"Reported B, observed A"
+correlated,conflict,1,45,44830000000,destination,"Reported B, observed A"
+correlated,conflict,1,49,48830000000,destination,"Reported B, observed A"
+correlated,conflict,1,53,52830000000,destination,"Reported B, observed A"
+correlated,conflict,1,57,56830000000,destination,"Reported B, observed A"
+recorded,conflict,1,1,830000000,destination,"Reported B, observed A"
+recorded,conflict,1,5,4830000000,destination,"Reported B, observed A"
+recorded,conflict,1,9,8830000000,destination,"Reported B, observed A"
+recorded,conflict,1,13,12830000000,destination,"Reported B, observed A"
+recorded,conflict,1,17,16830000000,destination,"Reported B, observed A"
+recorded,conflict,1,21,20830000000,destination,"Reported B, observed A"
+recorded,conflict,1,25,24830000000,destination,"Reported B, observed A"
+recorded,conflict,1,29,28830000000,destination,"Reported B, observed A"
+recorded,conflict,1,33,32830000000,destination,"Reported B, observed A"
+recorded,conflict,1,37,36830000000,destination,"Reported B, observed A"
+recorded,conflict,1,41,40830000000,destination,"Reported B, observed A"
+recorded,conflict,1,45,44830000000,destination,"Reported B, observed A"
+recorded,conflict,1,49,48830000000,destination,"Reported B, observed A"
+recorded,conflict,1,53,52830000000,destination,"Reported B, observed A"
+recorded,conflict,1,57,56830000000,destination,"Reported B, observed A"
+independent,conflict,1,1,830000000,destination,"Reported B, observed A"
+independent,conflict,1,5,4830000000,destination,"Reported B, observed A"
+independent,conflict,1,9,8830000000,destination,"Reported B, observed A"
+independent,conflict,1,13,12830000000,destination,"Reported B, observed A"
+independent,conflict,1,17,16830000000,destination,"Reported B, observed A"
+independent,conflict,1,21,20830000000,destination,"Reported B, observed A"
+independent,conflict,1,25,24830000000,destination,"Reported B, observed A"
+independent,conflict,1,29,28830000000,destination,"Reported B, observed A"
+independent,conflict,1,33,32830000000,destination,"Reported B, observed A"
+independent,conflict,1,37,36830000000,destination,"Reported B, observed A"
+independent,conflict,1,41,40830000000,destination,"Reported B, observed A"
+independent,conflict,1,45,44830000000,destination,"Reported B, observed A"
+independent,conflict,1,49,48830000000,destination,"Reported B, observed A"
+independent,conflict,1,53,52830000000,destination,"Reported B, observed A"
+independent,conflict,1,57,56830000000,destination,"Reported B, observed A"
+fixed,conflict,1,1,830000000,destination,"Reported B, observed A"
+fixed,conflict,1,5,4830000000,destination,"Reported B, observed A"
+fixed,conflict,1,9,8830000000,destination,"Reported B, observed A"
+fixed,conflict,1,13,12830000000,destination,"Reported B, observed A"
+fixed,conflict,1,17,16830000000,destination,"Reported B, observed A"
+fixed,conflict,1,21,20830000000,destination,"Reported B, observed A"
+fixed,conflict,1,25,24830000000,destination,"Reported B, observed A"
+fixed,conflict,1,29,28830000000,destination,"Reported B, observed A"
+fixed,conflict,1,33,32830000000,destination,"Reported B, observed A"
+fixed,conflict,1,37,36830000000,destination,"Reported B, observed A"
+fixed,conflict,1,41,40830000000,destination,"Reported B, observed A"
+fixed,conflict,1,45,44830000000,destination,"Reported B, observed A"
+fixed,conflict,1,49,48830000000,destination,"Reported B, observed A"
+fixed,conflict,1,53,52830000000,destination,"Reported B, observed A"
+fixed,conflict,1,57,56830000000,destination,"Reported B, observed A"
+reference,delay,1,1,880000000,warning,Bin confirmation overdue
+reference,delay,1,1,935000000,resolved,Late confirmation · Bin A
+reference,delay,1,5,4880000000,warning,Bin confirmation overdue
+reference,delay,1,5,4935000000,resolved,Late confirmation · Bin A
+reference,delay,1,9,8880000000,warning,Bin confirmation overdue
+reference,delay,1,9,8935000000,resolved,Late confirmation · Bin A
+reference,delay,1,13,12880000000,warning,Bin confirmation overdue
+reference,delay,1,13,12935000000,resolved,Late confirmation · Bin A
+reference,delay,1,17,16880000000,warning,Bin confirmation overdue
+reference,delay,1,17,16935000000,resolved,Late confirmation · Bin A
+reference,delay,1,21,20880000000,warning,Bin confirmation overdue
+reference,delay,1,21,20935000000,resolved,Late confirmation · Bin A
+reference,delay,1,25,24880000000,warning,Bin confirmation overdue
+reference,delay,1,25,24935000000,resolved,Late confirmation · Bin A
+reference,delay,1,29,28880000000,warning,Bin confirmation overdue
+reference,delay,1,29,28935000000,resolved,Late confirmation · Bin A
+reference,delay,1,33,32880000000,warning,Bin confirmation overdue
+reference,delay,1,33,32935000000,resolved,Late confirmation · Bin A
+reference,delay,1,37,36880000000,warning,Bin confirmation overdue
+reference,delay,1,37,36935000000,resolved,Late confirmation · Bin A
+reference,delay,1,41,40880000000,warning,Bin confirmation overdue
+reference,delay,1,41,40935000000,resolved,Late confirmation · Bin A
+reference,delay,1,45,44880000000,warning,Bin confirmation overdue
+reference,delay,1,45,44935000000,resolved,Late confirmation · Bin A
+reference,delay,1,49,48880000000,warning,Bin confirmation overdue
+reference,delay,1,49,48935000000,resolved,Late confirmation · Bin A
+reference,delay,1,53,52880000000,warning,Bin confirmation overdue
+reference,delay,1,53,52935000000,resolved,Late confirmation · Bin A
+reference,delay,1,57,56880000000,warning,Bin confirmation overdue
+reference,delay,1,57,56935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,1,880000000,warning,Bin confirmation overdue
+correlated,delay,1,1,935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,5,4880000000,warning,Bin confirmation overdue
+correlated,delay,1,5,4935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,9,8880000000,warning,Bin confirmation overdue
+correlated,delay,1,9,8935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,13,12880000000,warning,Bin confirmation overdue
+correlated,delay,1,13,12935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,17,16880000000,warning,Bin confirmation overdue
+correlated,delay,1,17,16935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,21,20880000000,warning,Bin confirmation overdue
+correlated,delay,1,21,20935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,25,24880000000,warning,Bin confirmation overdue
+correlated,delay,1,25,24935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,29,28880000000,warning,Bin confirmation overdue
+correlated,delay,1,29,28935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,33,32880000000,warning,Bin confirmation overdue
+correlated,delay,1,33,32935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,37,36880000000,warning,Bin confirmation overdue
+correlated,delay,1,37,36935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,41,40880000000,warning,Bin confirmation overdue
+correlated,delay,1,41,40935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,45,44880000000,warning,Bin confirmation overdue
+correlated,delay,1,45,44935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,49,48880000000,warning,Bin confirmation overdue
+correlated,delay,1,49,48935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,53,52880000000,warning,Bin confirmation overdue
+correlated,delay,1,53,52935000000,resolved,Late confirmation · Bin A
+correlated,delay,1,57,56880000000,warning,Bin confirmation overdue
+correlated,delay,1,57,56935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,1,880000000,warning,Bin confirmation overdue
+recorded,delay,1,1,935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,5,4880000000,warning,Bin confirmation overdue
+recorded,delay,1,5,4935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,9,8880000000,warning,Bin confirmation overdue
+recorded,delay,1,9,8935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,13,12880000000,warning,Bin confirmation overdue
+recorded,delay,1,13,12935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,17,16880000000,warning,Bin confirmation overdue
+recorded,delay,1,17,16935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,21,20880000000,warning,Bin confirmation overdue
+recorded,delay,1,21,20935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,25,24880000000,warning,Bin confirmation overdue
+recorded,delay,1,25,24935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,29,28880000000,warning,Bin confirmation overdue
+recorded,delay,1,29,28935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,33,32880000000,warning,Bin confirmation overdue
+recorded,delay,1,33,32935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,37,36880000000,warning,Bin confirmation overdue
+recorded,delay,1,37,36935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,41,40880000000,warning,Bin confirmation overdue
+recorded,delay,1,41,40935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,45,44880000000,warning,Bin confirmation overdue
+recorded,delay,1,45,44935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,49,48880000000,warning,Bin confirmation overdue
+recorded,delay,1,49,48935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,53,52880000000,warning,Bin confirmation overdue
+recorded,delay,1,53,52935000000,resolved,Late confirmation · Bin A
+recorded,delay,1,57,56880000000,warning,Bin confirmation overdue
+recorded,delay,1,57,56935000000,resolved,Late confirmation · Bin A
+independent,delay,1,1,880000000,warning,Bin confirmation overdue
+independent,delay,1,1,935000000,resolved,Late confirmation · Bin A
+independent,delay,1,5,4880000000,warning,Bin confirmation overdue
+independent,delay,1,5,4935000000,resolved,Late confirmation · Bin A
+independent,delay,1,9,8880000000,warning,Bin confirmation overdue
+independent,delay,1,9,8935000000,resolved,Late confirmation · Bin A
+independent,delay,1,13,12880000000,warning,Bin confirmation overdue
+independent,delay,1,13,12935000000,resolved,Late confirmation · Bin A
+independent,delay,1,17,16880000000,warning,Bin confirmation overdue
+independent,delay,1,17,16935000000,resolved,Late confirmation · Bin A
+independent,delay,1,21,20880000000,warning,Bin confirmation overdue
+independent,delay,1,21,20935000000,resolved,Late confirmation · Bin A
+independent,delay,1,25,24880000000,warning,Bin confirmation overdue
+independent,delay,1,25,24935000000,resolved,Late confirmation · Bin A
+independent,delay,1,29,28880000000,warning,Bin confirmation overdue
+independent,delay,1,29,28935000000,resolved,Late confirmation · Bin A
+independent,delay,1,33,32880000000,warning,Bin confirmation overdue
+independent,delay,1,33,32935000000,resolved,Late confirmation · Bin A
+independent,delay,1,37,36880000000,warning,Bin confirmation overdue
+independent,delay,1,37,36935000000,resolved,Late confirmation · Bin A
+independent,delay,1,41,40880000000,warning,Bin confirmation overdue
+independent,delay,1,41,40935000000,resolved,Late confirmation · Bin A
+independent,delay,1,45,44880000000,warning,Bin confirmation overdue
+independent,delay,1,45,44935000000,resolved,Late confirmation · Bin A
+independent,delay,1,49,48880000000,warning,Bin confirmation overdue
+independent,delay,1,49,48935000000,resolved,Late confirmation · Bin A
+independent,delay,1,53,52880000000,warning,Bin confirmation overdue
+independent,delay,1,53,52935000000,resolved,Late confirmation · Bin A
+independent,delay,1,57,56880000000,warning,Bin confirmation overdue
+independent,delay,1,57,56935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,1,880000000,warning,Bin confirmation overdue
+fixed,delay,1,1,935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,5,4880000000,warning,Bin confirmation overdue
+fixed,delay,1,5,4935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,9,8880000000,warning,Bin confirmation overdue
+fixed,delay,1,9,8935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,13,12880000000,warning,Bin confirmation overdue
+fixed,delay,1,13,12935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,17,16880000000,warning,Bin confirmation overdue
+fixed,delay,1,17,16935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,21,20880000000,warning,Bin confirmation overdue
+fixed,delay,1,21,20935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,25,24880000000,warning,Bin confirmation overdue
+fixed,delay,1,25,24935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,29,28880000000,warning,Bin confirmation overdue
+fixed,delay,1,29,28935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,33,32880000000,warning,Bin confirmation overdue
+fixed,delay,1,33,32935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,37,36880000000,warning,Bin confirmation overdue
+fixed,delay,1,37,36935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,41,40880000000,warning,Bin confirmation overdue
+fixed,delay,1,41,40935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,45,44880000000,warning,Bin confirmation overdue
+fixed,delay,1,45,44935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,49,48880000000,warning,Bin confirmation overdue
+fixed,delay,1,49,48935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,53,52880000000,warning,Bin confirmation overdue
+fixed,delay,1,53,52935000000,resolved,Late confirmation · Bin A
+fixed,delay,1,57,56880000000,warning,Bin confirmation overdue
+fixed,delay,1,57,56935000000,resolved,Late confirmation · Bin A
+reference,conflict,0,1,830000000,destination,"Reported B, observed A"
+reference,conflict,0,5,4830000000,destination,"Reported B, observed A"
+reference,conflict,0,9,8830000000,destination,"Reported B, observed A"
+reference,conflict,0,13,12830000000,destination,"Reported B, observed A"
+reference,conflict,0,17,16830000000,destination,"Reported B, observed A"
+reference,conflict,0,21,20830000000,destination,"Reported B, observed A"
+reference,conflict,0,25,24830000000,destination,"Reported B, observed A"
+reference,conflict,0,29,28830000000,destination,"Reported B, observed A"
+reference,conflict,0,33,32830000000,destination,"Reported B, observed A"
+reference,conflict,0,37,36830000000,destination,"Reported B, observed A"
+reference,conflict,0,41,40830000000,destination,"Reported B, observed A"
+reference,conflict,0,45,44830000000,destination,"Reported B, observed A"
+reference,conflict,0,49,48830000000,destination,"Reported B, observed A"
+reference,conflict,0,53,52830000000,destination,"Reported B, observed A"
+reference,conflict,0,57,56830000000,destination,"Reported B, observed A"
+correlated,conflict,0,1,830000000,destination,"Reported B, observed A"
+correlated,conflict,0,5,4830000000,destination,"Reported B, observed A"
+correlated,conflict,0,9,8830000000,destination,"Reported B, observed A"
+correlated,conflict,0,13,12830000000,destination,"Reported B, observed A"
+correlated,conflict,0,17,16830000000,destination,"Reported B, observed A"
+correlated,conflict,0,21,20830000000,destination,"Reported B, observed A"
+correlated,conflict,0,25,24830000000,destination,"Reported B, observed A"
+correlated,conflict,0,29,28830000000,destination,"Reported B, observed A"
+correlated,conflict,0,33,32830000000,destination,"Reported B, observed A"
+correlated,conflict,0,37,36830000000,destination,"Reported B, observed A"
+correlated,conflict,0,41,40830000000,destination,"Reported B, observed A"
+correlated,conflict,0,45,44830000000,destination,"Reported B, observed A"
+correlated,conflict,0,49,48830000000,destination,"Reported B, observed A"
+correlated,conflict,0,53,52830000000,destination,"Reported B, observed A"
+correlated,conflict,0,57,56830000000,destination,"Reported B, observed A"
+recorded,conflict,0,1,830000000,destination,"Reported B, observed A"
+recorded,conflict,0,5,4830000000,destination,"Reported B, observed A"
+recorded,conflict,0,9,8830000000,destination,"Reported B, observed A"
+recorded,conflict,0,13,12830000000,destination,"Reported B, observed A"
+recorded,conflict,0,17,16830000000,destination,"Reported B, observed A"
+recorded,conflict,0,21,20830000000,destination,"Reported B, observed A"
+recorded,conflict,0,25,24830000000,destination,"Reported B, observed A"
+recorded,conflict,0,29,28830000000,destination,"Reported B, observed A"
+recorded,conflict,0,33,32830000000,destination,"Reported B, observed A"
+recorded,conflict,0,37,36830000000,destination,"Reported B, observed A"
+recorded,conflict,0,41,40830000000,destination,"Reported B, observed A"
+recorded,conflict,0,45,44830000000,destination,"Reported B, observed A"
+recorded,conflict,0,49,48830000000,destination,"Reported B, observed A"
+recorded,conflict,0,53,52830000000,destination,"Reported B, observed A"
+recorded,conflict,0,57,56830000000,destination,"Reported B, observed A"
+independent,conflict,0,1,830000000,destination,"Reported B, observed A"
+independent,conflict,0,5,4830000000,destination,"Reported B, observed A"
+independent,conflict,0,9,8830000000,destination,"Reported B, observed A"
+independent,conflict,0,13,12830000000,destination,"Reported B, observed A"
+independent,conflict,0,17,16830000000,destination,"Reported B, observed A"
+independent,conflict,0,21,20830000000,destination,"Reported B, observed A"
+independent,conflict,0,25,24830000000,destination,"Reported B, observed A"
+independent,conflict,0,29,28830000000,destination,"Reported B, observed A"
+independent,conflict,0,33,32830000000,destination,"Reported B, observed A"
+independent,conflict,0,37,36830000000,destination,"Reported B, observed A"
+independent,conflict,0,41,40830000000,destination,"Reported B, observed A"
+independent,conflict,0,45,44830000000,destination,"Reported B, observed A"
+independent,conflict,0,49,48830000000,destination,"Reported B, observed A"
+independent,conflict,0,53,52830000000,destination,"Reported B, observed A"
+independent,conflict,0,57,56830000000,destination,"Reported B, observed A"
+fixed,conflict,0,1,830000000,destination,"Reported B, observed A"
+fixed,conflict,0,5,4830000000,destination,"Reported B, observed A"
+fixed,conflict,0,9,8830000000,destination,"Reported B, observed A"
+fixed,conflict,0,13,12830000000,destination,"Reported B, observed A"
+fixed,conflict,0,17,16830000000,destination,"Reported B, observed A"
+fixed,conflict,0,21,20830000000,destination,"Reported B, observed A"
+fixed,conflict,0,25,24830000000,destination,"Reported B, observed A"
+fixed,conflict,0,29,28830000000,destination,"Reported B, observed A"
+fixed,conflict,0,33,32830000000,destination,"Reported B, observed A"
+fixed,conflict,0,37,36830000000,destination,"Reported B, observed A"
+fixed,conflict,0,41,40830000000,destination,"Reported B, observed A"
+fixed,conflict,0,45,44830000000,destination,"Reported B, observed A"
+fixed,conflict,0,49,48830000000,destination,"Reported B, observed A"
+fixed,conflict,0,53,52830000000,destination,"Reported B, observed A"
+fixed,conflict,0,57,56830000000,destination,"Reported B, observed A"
+reference,delay,0,1,880000000,warning,Bin confirmation overdue
+reference,delay,0,1,935000000,resolved,Late confirmation · Bin A
+reference,delay,0,5,4880000000,warning,Bin confirmation overdue
+reference,delay,0,5,4935000000,resolved,Late confirmation · Bin A
+reference,delay,0,9,8880000000,warning,Bin confirmation overdue
+reference,delay,0,9,8935000000,resolved,Late confirmation · Bin A
+reference,delay,0,13,12880000000,warning,Bin confirmation overdue
+reference,delay,0,13,12935000000,resolved,Late confirmation · Bin A
+reference,delay,0,17,16880000000,warning,Bin confirmation overdue
+reference,delay,0,17,16935000000,resolved,Late confirmation · Bin A
+reference,delay,0,21,20880000000,warning,Bin confirmation overdue
+reference,delay,0,21,20935000000,resolved,Late confirmation · Bin A
+reference,delay,0,25,24880000000,warning,Bin confirmation overdue
+reference,delay,0,25,24935000000,resolved,Late confirmation · Bin A
+reference,delay,0,29,28880000000,warning,Bin confirmation overdue
+reference,delay,0,29,28935000000,resolved,Late confirmation · Bin A
+reference,delay,0,33,32880000000,warning,Bin confirmation overdue
+reference,delay,0,33,32935000000,resolved,Late confirmation · Bin A
+reference,delay,0,37,36880000000,warning,Bin confirmation overdue
+reference,delay,0,37,36935000000,resolved,Late confirmation · Bin A
+reference,delay,0,41,40880000000,warning,Bin confirmation overdue
+reference,delay,0,41,40935000000,resolved,Late confirmation · Bin A
+reference,delay,0,45,44880000000,warning,Bin confirmation overdue
+reference,delay,0,45,44935000000,resolved,Late confirmation · Bin A
+reference,delay,0,49,48880000000,warning,Bin confirmation overdue
+reference,delay,0,49,48935000000,resolved,Late confirmation · Bin A
+reference,delay,0,53,52880000000,warning,Bin confirmation overdue
+reference,delay,0,53,52935000000,resolved,Late confirmation · Bin A
+reference,delay,0,57,56880000000,warning,Bin confirmation overdue
+reference,delay,0,57,56935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,1,880000000,warning,Bin confirmation overdue
+correlated,delay,0,1,935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,5,4880000000,warning,Bin confirmation overdue
+correlated,delay,0,5,4935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,9,8880000000,warning,Bin confirmation overdue
+correlated,delay,0,9,8935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,13,12880000000,warning,Bin confirmation overdue
+correlated,delay,0,13,12935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,17,16880000000,warning,Bin confirmation overdue
+correlated,delay,0,17,16935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,21,20880000000,warning,Bin confirmation overdue
+correlated,delay,0,21,20935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,25,24880000000,warning,Bin confirmation overdue
+correlated,delay,0,25,24935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,29,28880000000,warning,Bin confirmation overdue
+correlated,delay,0,29,28935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,33,32880000000,warning,Bin confirmation overdue
+correlated,delay,0,33,32935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,37,36880000000,warning,Bin confirmation overdue
+correlated,delay,0,37,36935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,41,40880000000,warning,Bin confirmation overdue
+correlated,delay,0,41,40935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,45,44880000000,warning,Bin confirmation overdue
+correlated,delay,0,45,44935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,49,48880000000,warning,Bin confirmation overdue
+correlated,delay,0,49,48935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,53,52880000000,warning,Bin confirmation overdue
+correlated,delay,0,53,52935000000,resolved,Late confirmation · Bin A
+correlated,delay,0,57,56880000000,warning,Bin confirmation overdue
+correlated,delay,0,57,56935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,1,880000000,warning,Bin confirmation overdue
+recorded,delay,0,1,935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,5,4880000000,warning,Bin confirmation overdue
+recorded,delay,0,5,4935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,9,8880000000,warning,Bin confirmation overdue
+recorded,delay,0,9,8935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,13,12880000000,warning,Bin confirmation overdue
+recorded,delay,0,13,12935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,17,16880000000,warning,Bin confirmation overdue
+recorded,delay,0,17,16935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,21,20880000000,warning,Bin confirmation overdue
+recorded,delay,0,21,20935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,25,24880000000,warning,Bin confirmation overdue
+recorded,delay,0,25,24935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,29,28880000000,warning,Bin confirmation overdue
+recorded,delay,0,29,28935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,33,32880000000,warning,Bin confirmation overdue
+recorded,delay,0,33,32935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,37,36880000000,warning,Bin confirmation overdue
+recorded,delay,0,37,36935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,41,40880000000,warning,Bin confirmation overdue
+recorded,delay,0,41,40935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,45,44880000000,warning,Bin confirmation overdue
+recorded,delay,0,45,44935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,49,48880000000,warning,Bin confirmation overdue
+recorded,delay,0,49,48935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,53,52880000000,warning,Bin confirmation overdue
+recorded,delay,0,53,52935000000,resolved,Late confirmation · Bin A
+recorded,delay,0,57,56880000000,warning,Bin confirmation overdue
+recorded,delay,0,57,56935000000,resolved,Late confirmation · Bin A
+independent,delay,0,1,880000000,warning,Bin confirmation overdue
+independent,delay,0,1,935000000,resolved,Late confirmation · Bin A
+independent,delay,0,5,4880000000,warning,Bin confirmation overdue
+independent,delay,0,5,4935000000,resolved,Late confirmation · Bin A
+independent,delay,0,9,8880000000,warning,Bin confirmation overdue
+independent,delay,0,9,8935000000,resolved,Late confirmation · Bin A
+independent,delay,0,13,12880000000,warning,Bin confirmation overdue
+independent,delay,0,13,12935000000,resolved,Late confirmation · Bin A
+independent,delay,0,17,16880000000,warning,Bin confirmation overdue
+independent,delay,0,17,16935000000,resolved,Late confirmation · Bin A
+independent,delay,0,21,20880000000,warning,Bin confirmation overdue
+independent,delay,0,21,20935000000,resolved,Late confirmation · Bin A
+independent,delay,0,25,24880000000,warning,Bin confirmation overdue
+independent,delay,0,25,24935000000,resolved,Late confirmation · Bin A
+independent,delay,0,29,28880000000,warning,Bin confirmation overdue
+independent,delay,0,29,28935000000,resolved,Late confirmation · Bin A
+independent,delay,0,33,32880000000,warning,Bin confirmation overdue
+independent,delay,0,33,32935000000,resolved,Late confirmation · Bin A
+independent,delay,0,37,36880000000,warning,Bin confirmation overdue
+independent,delay,0,37,36935000000,resolved,Late confirmation · Bin A
+independent,delay,0,41,40880000000,warning,Bin confirmation overdue
+independent,delay,0,41,40935000000,resolved,Late confirmation · Bin A
+independent,delay,0,45,44880000000,warning,Bin confirmation overdue
+independent,delay,0,45,44935000000,resolved,Late confirmation · Bin A
+independent,delay,0,49,48880000000,warning,Bin confirmation overdue
+independent,delay,0,49,48935000000,resolved,Late confirmation · Bin A
+independent,delay,0,53,52880000000,warning,Bin confirmation overdue
+independent,delay,0,53,52935000000,resolved,Late confirmation · Bin A
+independent,delay,0,57,56880000000,warning,Bin confirmation overdue
+independent,delay,0,57,56935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,1,880000000,warning,Bin confirmation overdue
+fixed,delay,0,1,935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,5,4880000000,warning,Bin confirmation overdue
+fixed,delay,0,5,4935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,9,8880000000,warning,Bin confirmation overdue
+fixed,delay,0,9,8935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,13,12880000000,warning,Bin confirmation overdue
+fixed,delay,0,13,12935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,17,16880000000,warning,Bin confirmation overdue
+fixed,delay,0,17,16935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,21,20880000000,warning,Bin confirmation overdue
+fixed,delay,0,21,20935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,25,24880000000,warning,Bin confirmation overdue
+fixed,delay,0,25,24935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,29,28880000000,warning,Bin confirmation overdue
+fixed,delay,0,29,28935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,33,32880000000,warning,Bin confirmation overdue
+fixed,delay,0,33,32935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,37,36880000000,warning,Bin confirmation overdue
+fixed,delay,0,37,36935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,41,40880000000,warning,Bin confirmation overdue
+fixed,delay,0,41,40935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,45,44880000000,warning,Bin confirmation overdue
+fixed,delay,0,45,44935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,49,48880000000,warning,Bin confirmation overdue
+fixed,delay,0,49,48935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,53,52880000000,warning,Bin confirmation overdue
+fixed,delay,0,53,52935000000,resolved,Late confirmation · Bin A
+fixed,delay,0,57,56880000000,warning,Bin confirmation overdue
+fixed,delay,0,57,56935000000,resolved,Late confirmation · Bin A

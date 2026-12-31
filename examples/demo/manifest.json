@@ -1,0 +1,117 @@
+{
+  "config": {
+    "version": 1,
+    "seed": 241226,
+    "period_ns": 10000000,
+    "traces_per_split": 10,
+    "updates_per_trace": 6000,
+    "duration_s": 59,
+    "window_ms": 100,
+    "confirmation_ms": 80,
+    "calibration_false_fraction": 0.01,
+    "speed_mm_s": 1000,
+    "sensor_sigma_mm": 0.08,
+    "late_tolerance_ms": 0.25,
+    "scenarios": [
+      "normal",
+      "delay",
+      "drift",
+      "stale",
+      "conflict"
+    ],
+    "models": [
+      "fixed",
+      "independent",
+      "recorded",
+      "correlated",
+      "reference"
+    ],
+    "detectors": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ]
+  },
+  "inputs": {
+    "fit-00.csv": "6c5133ae8203b771f3308a48154ff4d797838c12d99cd4d3401956b4d1e15336",
+    "fit-01.csv": "8442bc916b9420f1a4fba6a60880569d956b9929d3fc1b56abfb47604cd2aff1",
+    "fit-02.csv": "eaf586632dff8827d863be730bd44868d49449f22dec0c2ee4cccd74563cfc31",
+    "fit-03.csv": "81d3b922b1171577ca4fbcd0d39f938536b1ae60608f0f5686d0ef1929a4b7ba",
+    "fit-04.csv": "9dd59192c4332525a7ca6b366600dc13fdc0770e5db4655ab8a556d245742ffa",
+    "fit-05.csv": "0b4954b424b2b2a743a24b5cf43e43f6e443dcd6546d2011567b63edd83ce08e",
+    "fit-06.csv": "a1f3e3bfb7bde8430acd5d4d40d4e603005fa4168b2564e7919f8eb513425787",
+    "fit-07.csv": "d9846458457acf4c67d11aad8f26b8a62f79e4494f2c05bea0b9b9330f2ba410",
+    "fit-08.csv": "6b8c354d815c89acb75bd737d8b4b56478d5a79aa5c72a8e6669f63f9dbb49c0",
+    "fit-09.csv": "66963b12fdabd6bcf36c01af2a57f14c16fe32727beeb79d7d1991e5aaae3ebd",
+    "cal-00.csv": "d88243251c7bb2adf98b16bb091d62784f5b91b8910892fb6cd40841044b09eb",
+    "cal-01.csv": "d4c022468fd67764bfe865835c89e1b518beafa11d1519c1159ecee0ddc232fa",
+    "cal-02.csv": "7fc46ce2fd0b0767e255782b3a02409328c9068038d8bc2e73001e80f3fa4a22",
+    "cal-03.csv": "3e6f68caeaeff3c48b3d3c89d35366a34c35e3a9a49b16cc96e29d857171b3cd",
+    "cal-04.csv": "78122a94f5cc584dca230c4db67a8fe1f4c2a479a198265e072b32d286e4e2f1",
+    "cal-05.csv": "1bcb86210c80c5db985e39abfa2913782d0faf058b1f9abc4c0f06f34eb79e6a",
+    "cal-06.csv": "35cfee853905a2a46517f1a207e951e4f6bdf31062bb5b237409cbadc442f1af",
+    "cal-07.csv": "b4c9c2224f5bf9b85220db2f692f598fe11fb33626ee119c73cfdca705f9e9e2",
+    "cal-08.csv": "7226eb54e83b8dbf9de2bdbf381c09ba5ec85eb6b06cc0a555e5583a45aead5f",
+    "cal-09.csv": "94f666e14d0d9cd95683ae19e276f085549b9d880d60510ba073f53c449d7287",
+    "test-00.csv": "17b51ed47f16b9af605c158ab83fc606a3a72dee9636bbf87df0ccfb2fb1970a",
+    "test-01.csv": "5f0851bcc7e56513a6336520446e6bee3a4219da9b5f08c672beab439c43fea2",
+    "test-02.csv": "62ceccd20e963e3c7859f34c0095d1659da9483f175606a71abf777a01727cb8",
+    "test-03.csv": "05718560d3101ce47ba93f30af1dcff9abc2fe2d3a6ef68873e91d22b31bf60b",
+    "test-04.csv": "68f6c82e31f3a4794bbd2c6b9cd3845492edd18041597af9ebe441bf7c6edc16",
+    "test-05.csv": "6cd71708cdb23b4ceda89dfd5541918a64e9c28cc2a640152cedbbad99cf89a5",
+    "test-06.csv": "d3608d6dde2b9ce921354e75ae905b6cfc9bf724a857627f06776bfcfb6b434d",
+    "test-07.csv": "441e6e0e858cf2bf26f0fe057cf231adb0a7c8054545339fc0b12ec1c18e01c8",
+    "test-08.csv": "6fd2b457bfbe99c68d2fdb0190c3d7ed48df770ac0efa54a16df46783b025397",
+    "test-09.csv": "32291fa49ee2971ec5f0d01516abb1bd71d93af94ef43518a57755a6e8004d84"
+  },
+  "thresholds": {
+    "D1": {
+      "rule": 0.6089434487372287,
+      "score": null,
+      "calibration_alarms": 5,
+      "parcels": 590
+    },
+    "D2": {
+      "rule": 0.42428183523800556,
+      "score": null,
+      "calibration_alarms": 5,
+      "parcels": 590
+    },
+    "D3": {
+      "rule": 0.6113527818165778,
+      "score": 0.2832354610316008,
+      "calibration_alarms": 5,
+      "parcels": 590
+    },
+    "D4": {
+      "rule": 0.42428183523800556,
+      "score": 0.19690597100249574,
+      "calibration_alarms": 5,
+      "parcels": 590
+    }
+  },
+  "block": 64,
+  "run": {
+    "id": "f48253abd8b8",
+    "batch": "79614450e0fa",
+    "created": 1798266256.6305504,
+    "status": "running",
+    "attempt": 1,
+    "mode": "demo",
+    "model": "reference",
+    "scenario": "showcase",
+    "rep": 0,
+    "seed": 244226,
+    "duration": 30,
+    "noise": 1.0,
+    "note": null,
+    "summary": null,
+    "updated": 1798266256.645608
+  },
+  "timing_seed": null,
+  "timing_split": "test",
+  "detector_version": "1.0.0",
+  "source": "reference",
+  "trace_id": "f48253abd8b8-1"
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1, "seed": 241226, "period_ns": 10000000,
+  "traces_per_split": 10, "updates_per_trace": 6000,
+  "duration_s": 59, "window_ms": 100, "confirmation_ms": 80,
+  "calibration_false_fraction": 0.01,
+  "speed_mm_s": 1000, "sensor_sigma_mm": 0.08, "late_tolerance_ms": 0.25,
+  "scenarios": ["normal", "delay", "drift", "stale", "conflict"],
+  "models": ["fixed","independent","recorded","correlated","reference"],
+  "detectors": ["D1","D2","D3","D4"]
+}

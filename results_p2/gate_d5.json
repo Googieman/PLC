@@ -1,0 +1,86 @@
+{
+  "detector": "D5",
+  "verdict": "PASS",
+  "passed_count": 5,
+  "total_count": 5,
+  "failing_runtimes": [],
+  "criteria": {
+    "fa1000_max": 35.0,
+    "recall_min": 0.8,
+    "transfer_mult_max": 2.0,
+    "noise_shift_fa1000_max": 100.0
+  },
+  "per_plc": [
+    {
+      "runtime": "classicladder_bare",
+      "label": "LinuxCNC ClassicLadder",
+      "holdout": false,
+      "status": "PASS",
+      "fa1000": 0.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "noise_fa1000": 0.0,
+      "worst_cross_fa1000": 0.0,
+      "worst_cross_src": "openplc_podman",
+      "p99_ms": 10.246,
+      "reasons": []
+    },
+    {
+      "runtime": "openplc_podman",
+      "label": "OpenPLC v3 (Podman)",
+      "holdout": false,
+      "status": "PASS",
+      "fa1000": 0.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "noise_fa1000": 17.86,
+      "worst_cross_fa1000": 0.0,
+      "worst_cross_src": "classicladder_bare",
+      "p99_ms": 10.906,
+      "reasons": []
+    },
+    {
+      "runtime": "openplc_loaded",
+      "label": "OpenPLC v3 (Loaded)",
+      "holdout": false,
+      "status": "PASS",
+      "fa1000": 0.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "noise_fa1000": 13.89,
+      "worst_cross_fa1000": 0.0,
+      "worst_cross_src": "classicladder_bare",
+      "p99_ms": 10.959,
+      "reasons": []
+    },
+    {
+      "runtime": "beremiz_bare",
+      "label": "Beremiz / MatIEC (C)",
+      "holdout": false,
+      "status": "PASS",
+      "fa1000": 0.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "noise_fa1000": 3.97,
+      "worst_cross_fa1000": 0.0,
+      "worst_cross_src": "classicladder_bare",
+      "p99_ms": 10.197,
+      "reasons": []
+    },
+    {
+      "runtime": "forte_podman",
+      "label": "4diac FORTE (IEC 61499)",
+      "holdout": true,
+      "status": "PASS",
+      "fa1000": 0.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "noise_fa1000": 3.97,
+      "worst_cross_fa1000": 0.0,
+      "worst_cross_src": "classicladder_bare",
+      "p99_ms": 10.268,
+      "reasons": []
+    }
+  ],
+  "next_action": "Keep D5 and proceed to stress tests / GRFICSv3 validation."
+}

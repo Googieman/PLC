@@ -1,0 +1,68 @@
+[
+  {
+    "recording": false,
+    "updates": 400,
+    "elapsed_ns": 4002996204,
+    "ns_per_update": 10007490.51,
+    "counter_read_ns": [
+      2855003,
+      2778198
+    ],
+    "peak_interval_ns": 10292132
+  },
+  {
+    "recording": true,
+    "updates": 399,
+    "elapsed_ns": 3996271124,
+    "ns_per_update": 10015717.102756891,
+    "counter_read_ns": [
+      1926782,
+      2346418
+    ],
+    "peak_interval_ns": 10245867
+  },
+  {
+    "recording": true,
+    "updates": 400,
+    "elapsed_ns": 3999154256,
+    "ns_per_update": 9997885.64,
+    "counter_read_ns": [
+      2000463,
+      2291129
+    ],
+    "peak_interval_ns": 10254629
+  },
+  {
+    "recording": false,
+    "updates": 400,
+    "elapsed_ns": 4002706973,
+    "ns_per_update": 10006767.4325,
+    "counter_read_ns": [
+      2060310,
+      2790512
+    ],
+    "peak_interval_ns": 10247020
+  },
+  {
+    "recording": false,
+    "updates": 400,
+    "elapsed_ns": 4003157788,
+    "ns_per_update": 10007894.47,
+    "counter_read_ns": [
+      2648144,
+      2948050
+    ],
+    "peak_interval_ns": 10265255
+  },
+  {
+    "recording": true,
+    "updates": 400,
+    "elapsed_ns": 4002584474,
+    "ns_per_update": 10006461.185,
+    "counter_read_ns": [
+      2128768,
+      2294512
+    ],
+    "peak_interval_ns": 10317180
+  }
+]

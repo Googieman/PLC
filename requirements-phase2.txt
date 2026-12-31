@@ -1,0 +1,7 @@
+# Phase 2 isolated dependencies (keeps v1 .venv pin-exact)
+pymodbus>=3.7,<4
+numpy>=2.0
+pyarrow>=18.0
+simpy>=4.1
+scipy>=1.14
+asyncua>=1.1

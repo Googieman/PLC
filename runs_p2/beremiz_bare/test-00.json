@@ -1,0 +1,10 @@
+{
+  "runtime": "beremiz_bare",
+  "mode": "bare",
+  "protocol": "modbus_tcp",
+  "period_ns": 10000000,
+  "count": 1500,
+  "output_mismatches": 0,
+  "sha256": "dba58358f74de72a9a2937ad223bc1eb943730b98aa43ff0a1caffd5ce085870",
+  "recorded_at": "2026-12-31T11:49:43+0530"
+}

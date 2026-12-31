@@ -1,0 +1,6 @@
+runtime,label,architecture,mode,protocol,holdout,samples,median_ms,p99_ms,max_ms,jitter_ms,lag1,late_pct,rtt_median_ms,rtt_p99_ms
+classicladder_bare,LinuxCNC ClassicLadder,Cyclic HAL Ladder,bare,hal,False,6000,10.0,10.246,10.289,0.086,-0.379,0.45,,
+openplc_podman,OpenPLC v3 (Podman),IEC 61131-3 ST,podman,modbus_tcp,False,1500,9.998,10.906,12.432,0.429,-0.258,19.33,1.102,2.148
+openplc_loaded,OpenPLC v3 (Loaded),IEC 61131-3 ST,podman_loaded,modbus_tcp,False,1500,9.993,10.959,54.826,2.274,-0.038,20.47,1.166,2.299
+beremiz_bare,Beremiz / MatIEC (C),Compiled ANSI C,bare,modbus_tcp,False,1500,10.0,10.197,10.3,0.087,-0.385,0.27,0.744,1.638
+forte_podman,4diac FORTE (IEC 61499),Event-driven C++,podman,fbdk_tcp,True,1500,9.998,10.268,10.386,0.275,-0.144,1.47,0.201,0.442

@@ -1,0 +1,19 @@
+.venv/
+.venv-p2/
+.localcnc/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
+runs/
+*.partial
+*.log
+.preview/
+ChronoPLC.zip
+artifacts/
+
+# Third-party PLC runtime sources (OpenPLC v3 / matiec / 4diac FORTE).
+# Nested git clones; fetch separately and rebuild with scripts/phase2/run-runtimes.sh.
+phase2/vendor/

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "timing": "fixed",
+  "units": [
+    {
+      "id": "u1",
+      "kind": "toggle",
+      "x": 42,
+      "y": 60,
+      "on": true,
+      "name": "Switch",
+      "code": ""
+    },
+    {
+      "id": "u2",
+      "kind": "plc",
+      "x": 340,
+      "y": 60,
+      "on": false,
+      "name": "PLC",
+      "code": "T0(500) = I0\nQ0 = T0"
+    },
+    {
+      "id": "u3",
+      "kind": "lamp",
+      "x": 640,
+      "y": 60,
+      "on": false,
+      "name": "Lamp",
+      "code": ""
+    }
+  ],
+  "wires": [
+    {
+      "from": "u1.OUT",
+      "to": "u2.I0"
+    },
+    {
+      "from": "u2.Q0",
+      "to": "u3.IN"
+    }
+  ]
+}
